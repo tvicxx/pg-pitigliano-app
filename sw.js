@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pg-app-v17';
+const CACHE_NAME = 'pg-app-v18';
 // Elenco di tutti i file da salvare nella memoria del telefono
 const ASSETS = [
   './',

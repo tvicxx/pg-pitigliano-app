@@ -149,6 +149,7 @@ def tidy(markup):
     markup = re.sub(r"^[ \xa0]+", "", markup)
     markup = markup.replace("\xa0", " ")
     markup = re.sub(r" {2,}", " ", markup)
+    markup = re.sub(r"([:,.!?])<em>", r"\1 <em>", markup)  # la risposta in corsivo non resta attaccata ai due punti
     markup = re.sub(r"[ \t]*<br>[ \t]*", "<br>", markup)
     markup = re.sub(r"(<br>){3,}", "<br><br>", markup)
     markup = re.sub(r"^(<br>)+|(<br>)+$", "", markup.strip())

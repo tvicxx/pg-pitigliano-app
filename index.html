@@ -587,7 +587,7 @@
           ${s.antifona ? `<div class="lit-body lit-ant">${s.antifona}</div>` : ''}
           ${s.titolo ? `<h3>${escapeHtml(s.titolo)}</h3>` : ''}
           ${s.sottotitolo ? `<p class="lit-sub">${escapeHtml(s.sottotitolo)}</p>` : ''}
-          ${s.html ? `<div class="lit-body${/^(intercessioni|invocazioni)/i.test(s.titolo || '') ? ' lit-resp' : ''}">${s.html}</div>` : ''}
+          ${s.html ? `<div class="lit-body${/^(intercession|invocazion)/i.test(s.titolo || '') ? ' lit-resp' : ''}">${s.html}</div>` : ''}
         </div>`;
       return `
         <p class="lit-date">${escapeHtml(day.dataLabel)}</p>
