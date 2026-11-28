@@ -163,6 +163,8 @@
     .lit-ant p { margin-bottom: 10px; }
     /* Liturgia delle Ore: l'epigrafe in corsivo che introduce il salmo (e le note) più piccola e più chiara dei versetti */
     #ore .lit-body em { font-size: 0.76em; line-height: 1.5; color: var(--text-soft); }
+    /* la risposta delle intercessioni/invocazioni è preghiera vera: dimensione e colore del testo normale (resta in corsivo) */
+    #ore .lit-body.lit-resp em { font-size: inherit; line-height: inherit; color: inherit; }
     .lit-source { font-size: 0.8rem; color: var(--text-muted); border-top: 1px solid var(--border-soft); padding-top: 10px; margin-top: 8px; }
     .lit-source a { color: var(--primary); }
     .lit-msg { color: var(--text-soft); text-align: center; margin: 12px 0; }
@@ -194,6 +196,10 @@
     /* Footer / Crediti */
     footer { text-align: center; padding: 16px; background: var(--surface); font-size: 0.85rem; color: var(--text-soft); border-top: 1px solid var(--border-soft); margin-top: auto; }
     footer a { color: var(--primary); text-decoration: underline; margin-left: 6px; cursor: pointer; }
+    /* Segnalazione problemi: volutamente discreta */
+    footer .report { margin-top: 8px; font-size: 0.72rem; }
+    footer .report a { color: var(--text-soft); opacity: 0.75; text-decoration: none; margin-left: 0; }
+    footer .report a:hover, footer .report a:focus-visible { opacity: 1; text-decoration: underline; }
 
     /* Tema scuro: si attiva da solo se il browser/telefono è impostato sul tema scuro */
     @media (prefers-color-scheme: dark) {
@@ -327,6 +333,7 @@
 
   <footer>
     Made with 😇 by Vicarelli Tommaso | <a onclick="toggleModal(true)">Stato del sito 📊</a>
+    <div class="report"><a id="reportLink" href="https://github.com/tvicxx/pg-pitigliano-app/issues/new" target="_blank" rel="noopener" onclick="prepareReport(this)">Segnala un problema</a></div>
   </footer>
 
   <script src="canti.js"></script>
@@ -340,6 +347,17 @@
       // una scheda nascosta perde lo scorrimento: ricentra il giorno scelto
       if (tabId === 'liturgia') centerSelectedDay(false);
       if (tabId === 'ore') openOreTab();
+    }
+
+    // Apre una nuova segnalazione su GitHub già compilata con sezione e dispositivo
+    function prepareReport(a) {
+      const attivo = document.querySelector('nav button.active');
+      const sezione = attivo ? attivo.textContent.trim() : '-';
+      const corpo = 'Cosa non funziona? (scrivi qui sotto)\n\n\n\n---\nSezione: ' + sezione +
+        '\nDispositivo: ' + navigator.userAgent +
+        '\nOnline: ' + (navigator.onLine ? 'sì' : 'no');
+      a.href = 'https://github.com/tvicxx/pg-pitigliano-app/issues/new?title=' +
+        encodeURIComponent('Segnalazione: ' + sezione) + '&body=' + encodeURIComponent(corpo);
     }
 
     function toggleModal(show) {
@@ -569,7 +587,7 @@
           ${s.antifona ? `<div class="lit-body lit-ant">${s.antifona}</div>` : ''}
           ${s.titolo ? `<h3>${escapeHtml(s.titolo)}</h3>` : ''}
           ${s.sottotitolo ? `<p class="lit-sub">${escapeHtml(s.sottotitolo)}</p>` : ''}
-          ${s.html ? `<div class="lit-body">${s.html}</div>` : ''}
+          ${s.html ? `<div class="lit-body${/^(intercessioni|invocazioni)/i.test(s.titolo || '') ? ' lit-resp' : ''}">${s.html}</div>` : ''}
         </div>`;
       return `
         <p class="lit-date">${escapeHtml(day.dataLabel)}</p>
