@@ -1,4 +1,4 @@
-name: Aggiorna liturgia del giorno
+name: Aggiorna Messa e Liturgia delle Ore
 
 on:
   schedule:
@@ -18,17 +18,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Scarica la messa del giorno dalla CEI
+      # I due download sono indipendenti: se una fallisce, l'altra viene comunque salvata
+      - name: Scarica la Messa del Giorno dalla CEI
+        id: messa
+        continue-on-error: true
         run: python3 scripts/fetch_liturgia.py --days 14
 
-      - name: Salva messa.json se è cambiato
+      - name: Scarica la Liturgia delle Ore dalla CEI
+        id: ore
+        continue-on-error: true
+        run: python3 scripts/fetch_ore.py --days 14
+
+      - name: Salva messa.json e ore.json se sono cambiati
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add messa.json
+          git add messa.json ore.json
           if git diff --cached --quiet; then
             echo "Nessuna modifica da salvare"
           else
-            git commit -m "chore: aggiorna liturgia del giorno"
+            git commit -m "chore: aggiorna Messa del Giorno e Liturgia delle Ore"
             git push
           fi
+
+      - name: Segnala eventuali errori di download
+        if: steps.messa.outcome == 'failure' || steps.ore.outcome == 'failure'
+        run: |
+          echo "Messa: ${{ steps.messa.outcome }} - Liturgia delle Ore: ${{ steps.ore.outcome }}"
+          exit 1
