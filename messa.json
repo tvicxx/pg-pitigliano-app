@@ -1,729 +1,6 @@
 {
  "fonte": "https://www.chiesacattolica.it/liturgia-del-giorno/",
  "giorni": {
-  "20261208": {
-   "data": "2026-12-08",
-   "dataLabel": "08 Dicembre 2026",
-   "giorno": "IMMACOLATA CONCEZIONE DELLA BEATA VERGINE MARIA - SOLENNITÀ",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261208",
-   "messe": [
-    {
-     "titolo": "",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Io gioisco pienamente nel Signore, la mia anima esulta nel mio Dio:<br>mi ha rivestito delle vesti di salvezza, mi ha avvolto con il manto della giustizia,<br>come una sposa si adorna di gioielli. (Is 61,10)<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>O Padre, che nell’Immacolata Concezione della Vergine<br>hai preparato una degna dimora per il tuo Figlio,<br>e in previsione della morte di lui<br>l’hai preservata da ogni macchia di peccato,<br>concedi anche a noi, per sua intercessione,<br>di venire incontro a te in santità e purezza di spirito.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Porrò inimicizia tra la tua stirpe e la stirpe della donna.",
-       "versetto": "",
-       "html": "<p>Dal libro della Gènesi<br>Gen 3,9-15.20<br><br>[Dopo che l'uomo ebbe mangiato del frutto dell'albero,] il Signore Dio lo chiamò e gli disse: «Dove sei?». Rispose: «Ho udito la tua voce nel giardino: ho avuto paura, perché sono nudo, e mi sono nascosto». Riprese: «Chi ti ha fatto sapere che sei nudo? Hai forse mangiato dell'albero di cui ti avevo comandato di non mangiare?». Rispose l'uomo: «La donna che tu mi hai posto accanto mi ha dato dell'albero e io ne ho mangiato». Il Signore Dio disse alla donna: «Che hai fatto?». Rispose la donna: «Il serpente mi ha ingannata e io ho mangiato».<br>Allora il Signore Dio disse al serpente:<br>«Poiché hai fatto questo,<br>maledetto tu fra tutto il bestiame<br>e fra tutti gli animali selvatici!<br>Sul tuo ventre camminerai<br>e polvere mangerai<br>per tutti i giorni della tua vita.<br>Io porrò inimicizia fra te e la donna,<br>fra la tua stirpe e la sua stirpe:<br>questa ti schiaccerà la testa<br>e tu le insidierai il calcagno».<br>L'uomo chiamò sua moglie Eva, perché ella fu la madre di tutti i viventi.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 97 (98)",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Cantate al Signore un canto nuovo, perché ha compiuto meraviglie.</strong><br>Cantate al Signore un canto nuovo,<br>perché ha compiuto meraviglie.<br>Gli ha dato vittoria la sua destra<br>e il suo braccio santo. <span class=\"rosso\">R.</span><br><br>Il Signore ha fatto conoscere la sua salvezza,<br>agli occhi delle genti ha rivelato la sua giustizia.<br>Egli si è ricordato del suo amore,<br>della sua fedeltà alla casa d'Israele. <span class=\"rosso\">R.</span><br><br>Tutti i confini della terra hanno veduto<br>la vittoria del nostro Dio.<br>Acclami il Signore tutta la terra,<br>gridate, esultate, cantate inni! <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Seconda Lettura",
-       "sottotitolo": "In Cristo Dio ci ha scelti prima della creazione del mondo.",
-       "versetto": "",
-       "html": "<p>Dalla lettera di san Paolo apostolo agli Efesìni<br>Ef 1,3-6.11-12<br><br>Benedetto Dio, Padre del Signore nostro Gesù Cristo,<br>che ci ha benedetti con ogni benedizione spirituale nei cieli in Cristo.<br>In lui ci ha scelti prima della creazione del mondo<br>per essere santi e immacolati di fronte a lui nella carità,<br>predestinandoci a essere per lui figli adottivi<br>mediante Gesù Cristo,<br>secondo il disegno d'amore della sua volontà,<br>a lode dello splendore della sua grazia,<br>di cui ci ha gratificati nel Figlio amato.<br>In lui siamo stati fatti anche eredi,<br>predestinati - secondo il progetto di colui<br>che tutto opera secondo la sua volontà -<br>a essere lode della sua gloria,<br>noi, che già prima abbiamo sperato nel Cristo.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Rallégrati, piena di grazia,<br>il Signore è con te,<br>benedetta tu fra le donne. (Cf. Lc 1,28.42)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "«Rallégrati, piena di grazia: il Signore è con te».",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Luca<br>Lc 1,26-38<br><br>In quel tempo, l'angelo Gabriele fu mandato da Dio in una città della Galilea, chiamata Nàzaret, a una vergine, promessa sposa di un uomo della casa di Davide, di nome Giuseppe. La vergine si chiamava Maria. Entrando da lei, disse: «Rallégrati, piena di grazia: il Signore è con te».<br>A queste parole ella fu molto turbata e si domandava che senso avesse un saluto come questo. L'angelo le disse: «Non temere, Maria, perché hai trovato grazia presso Dio. Ed ecco, concepirai un figlio, lo darai alla luce e lo chiamerai Gesù.<br>Sarà grande e verrà chiamato Figlio dell'Altissimo; il Signore Dio gli darà il trono di Davide suo padre e regnerà per sempre sulla casa di Giacobbe e il suo regno non avrà fine».<br>Allora Maria disse all'angelo: «Come avverrà questo, poiché non conosco uomo?». Le rispose l'angelo: «Lo Spirito Santo scenderà su di te e la potenza dell'Altissimo ti coprirà con la sua ombra. Perciò colui che nascerà sarà santo e sarà chiamato Figlio di Dio. Ed ecco, Elisabetta, tua parente, nella sua vecchiaia ha concepito anch'essa un figlio e questo è il sesto mese per lei, che era detta sterile: nulla è impossibile a Dio».<br>Allora Maria disse: «Ecco la serva del Signore: avvenga per me secondo la tua parola». E l'angelo si allontanò da lei.<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p><span class=\"rosso\">Si dice il Credo.</span></p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Accetta con benevolenza, o Signore, il sacrificio di salvezza<br>che ti offriamo nella solennità dell’Immacolata Concezione<br>della beata Vergine Maria,<br>e come noi la riconosciamo preservata per tua grazia<br>da ogni macchia di peccato, così, per sua intercessione,<br>fa’ che siamo liberati da ogni colpa.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Grandi cose di te si cantano, o Maria:<br>da te è nato il sole di giustizia, Cristo, nostro Dio.</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>I sacramenti che abbiamo ricevuto, Signore Dio nostro,<br>guariscano in noi le ferite di quella colpa<br>da cui, in modo singolare,<br>hai preservato la beata Vergine Maria<br>nella sua Immacolata Concezione.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "20261209": {
-   "data": "2026-12-09",
-   "dataLabel": "09 Dicembre 2026",
-   "giorno": "MERCOLEDÌ DELLA II SETTIMANA DI AVVENTO",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261209",
-   "messe": [
-    {
-     "titolo": "MERCOLEDÌ DELLA II SETTIMANA DI AVVENTO",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Il Signore viene, non tarderà:<br>metterà in luce i segreti delle tenebre<br>e si rivelerà a tutte le genti. (Cf. Ab 2,3; 1Cor 4,5)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Dio onnipotente,<br>che ci comandi di preparare la via a Cristo Signore,<br>donaci, nella tua benevolenza,<br>di non lasciarci abbattere dalle nostre debolezze,<br>mentre attendiamo la consolante presenza del medico celeste.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Il Signore dà forza a chi è stanco.",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaìa<br>Is 40,25-31<br><br>«A chi potreste paragonarmi,<br>quasi che io gli sia pari?» dice il Santo.<br>Levate in alto i vostri occhi e guardate:<br>chi ha creato tali cose?<br>Egli fa uscire in numero preciso il loro esercito<br>e le chiama tutte per nome;<br>per la sua onnipotenza e il vigore della sua forza<br>non ne manca alcuna.<br>Perché dici, Giacobbe,<br>e tu, Israele, ripeti:<br>«La mia via è nascosta al Signore<br>e il mio diritto è trascurato dal mio Dio»?<br>Non lo sai forse?<br>Non l'hai udito?<br>Dio eterno è il Signore,<br>che ha creato i confini della terra.<br>Egli non si affatica né si stanca,<br>la sua intelligenza è inscrutabile.<br>Egli dà forza allo stanco<br>e moltiplica il vigore allo spossato.<br>Anche i giovani faticano e si stancano,<br>gli adulti inciampano e cadono;<br>ma quanti sperano nel Signore riacquistano forza,<br>mettono ali come aquile,<br>corrono senza affannarsi,<br>camminano senza stancarsi.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 102 (103)",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Benedici il Signore, anima mia.</strong><br>Benedici il Signore, anima mia,<br>quanto è in me benedica il suo santo nome.<br>Benedici il Signore, anima mia,<br>non dimenticare tutti i suoi benefici. <span class=\"rosso\">R.</span><br><br>Egli perdona tutte le tue colpe,<br>guarisce tutte le tue infermità,<br>salva dalla fossa la tua vita,<br>ti circonda di bontà e misericordia. <span class=\"rosso\">R.</span><br><br>Misericordioso e pietoso è il Signore,<br>lento all'ira e grande nell'amore.<br>Non ci tratta secondo i nostri peccati<br>e non ci ripaga secondo le nostre colpe. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Ecco, viene il Signore a salvare il suo popolo:<br>beati coloro che sono preparati all'incontro.<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Venite a me, voi tutti che siete stanchi.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 11,28-30<br><br>In quel tempo, Gesù disse:<br>«Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro. Prendete il mio giogo sopra di voi e imparate da me, che sono mite e umile di cuore, e troverete ristoro per la vostra vita. Il mio giogo infatti è dolce e il mio peso leggero».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Sempre si rinnovi, o Signore,<br>l’offerta di questo sacrificio<br>che attua il santo mistero da te istituito,<br>e con la sua divina potenza<br>renda efficace in noi l’opera della salvezza.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>Dio onnipotente, l’umile offerta che presentiamo<br>ti sia gradita e ci purifichi nel corpo e nello spirito.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Ecco, il Signore nostro viene con potenza,<br>perché si aprano gli occhi dei suoi servi. (Cf. Is 40,10; 35,5)<br><br><span class=\"rosso\"> Oppure:</span><br><br>«Venite a me, voi tutti che siete stanchi e oppressi,<br>e io vi darò ristoro», dice il Signore. (Mt 11,28)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Imploriamo, o Signore, la tua misericordia:<br>la forza divina di questo sacramento<br>ci purifichi dal peccato<br>e ci prepari alle feste del Natale.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>I santi doni da te ricevuti ci rinnovino, o Signore,<br>perché possiamo progredire nel tuo servizio.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    },
-    {
-     "titolo": "SAN GIOVANNI DIEGO CUAUHTLATOATZIN – MEMORIA FACOLTATIVA",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Il giusto gioisce della tua potenza, o Signore.<br>Quanto esulta per la tua vittoria!<br>Hai esaudito il desiderio del suo cuore. (Cf. Sal 20,2-3)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>O Dio, che per mezzo di san Giovanni Diego<br>hai mostrato l’amore della santissima Vergine Maria<br>per il tuo popolo, fa’ che, per sua intercessione,<br>seguendo le esortazioni della nostra Madre di Guadalupe,<br>possiamo compiere sempre la tua volontà.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Il Signore dà forza a chi è stanco.",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaìa<br>Is 40,25-31<br><br>«A chi potreste paragonarmi,<br>quasi che io gli sia pari?» dice il Santo.<br>Levate in alto i vostri occhi e guardate:<br>chi ha creato tali cose?<br>Egli fa uscire in numero preciso il loro esercito<br>e le chiama tutte per nome;<br>per la sua onnipotenza e il vigore della sua forza<br>non ne manca alcuna.<br>Perché dici, Giacobbe,<br>e tu, Israele, ripeti:<br>«La mia via è nascosta al Signore<br>e il mio diritto è trascurato dal mio Dio»?<br>Non lo sai forse?<br>Non l'hai udito?<br>Dio eterno è il Signore,<br>che ha creato i confini della terra.<br>Egli non si affatica né si stanca,<br>la sua intelligenza è inscrutabile.<br>Egli dà forza allo stanco<br>e moltiplica il vigore allo spossato.<br>Anche i giovani faticano e si stancano,<br>gli adulti inciampano e cadono;<br>ma quanti sperano nel Signore riacquistano forza,<br>mettono ali come aquile,<br>corrono senza affannarsi,<br>camminano senza stancarsi.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 102 (103)",
-       "html": "<p><strong><span class=\"rosso\">R. </span>Benedici il Signore, anima mia.</strong><br>Benedici il Signore, anima mia,<br>quanto è in me benedica il suo santo nome.<br>Benedici il Signore, anima mia,<br>non dimenticare tutti i suoi benefici. <span class=\"rosso\">R.</span><br><br>Egli perdona tutte le tue colpe,<br>guarisce tutte le tue infermità,<br>salva dalla fossa la tua vita,<br>ti circonda di bontà e misericordia. <span class=\"rosso\">R.</span><br><br>Misericordioso e pietoso è il Signore,<br>lento all'ira e grande nell'amore.<br>Non ci tratta secondo i nostri peccati<br>e non ci ripaga secondo le nostre colpe.<span class=\"rosso\"> R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Ecco, viene il Signore a salvare il suo popolo:<br>beati coloro che sono preparati all'incontro.<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Venite a me, voi tutti che siete stanchi.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 11,28-30<br><br>In quel tempo, Gesù disse:<br>«Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro. Prendete il mio giogo sopra di voi e imparate da me, che sono mite e umile di cuore, e troverete ristoro per la vostra vita. Il mio giogo infatti è dolce e il mio peso leggero».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>L’offerta che ti presentiamo, o Signore,<br>nella memoria di san Giovanni Diego<br>ottenga ai tuoi fedeli<br>i doni dell’unità e della pace.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>«Se qualcuno vuol venire dietro a me, rinneghi se stesso,<br>prenda la sua croce e mi segua», dice il Signore. (Mt 16,24)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Il sacramento che abbiamo ricevuto<br>nella memoria di san Giovanni Diego, o Signore,<br>santifichi le nostre menti e i nostri cuori<br>e ci renda partecipi della natura divina.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "20261210": {
-   "data": "2026-12-10",
-   "dataLabel": "10 Dicembre 2026",
-   "giorno": "GIOVEDÌ DELLA II SETTIMANA DI AVVENTO",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261210",
-   "messe": [
-    {
-     "titolo": "GIOVEDÌ DELLA II SETTIMANA DI AVVENTO",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Tu sei vicino, o Signore, e tutte le tue vie sono verità;<br>fin dal principio, dalle tue testimonianze<br>ho conosciuto che in eterno tu sei. (Cf. Sal 118,151-152)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Ridesta i nostri cuori, o Padre,<br>a preparare le vie del tuo Figlio unigenito,<br>e fa’ che, per la sua venuta,<br>possiamo servirti con purezza di spirito.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Io sono il tuo redentore, il Santo d'Israele.",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaìa<br>Is 41,13-20<br><br>Io sono il Signore, tuo Dio,<br>che ti tengo per la destra<br>e ti dico: «Non temere, io ti vengo in aiuto».<br>Non temere, vermiciattolo di Giacobbe,<br>larva d'Israele;<br>io vengo in tuo aiuto - oràcolo del Signore -,<br>tuo redentore è il Santo d'Israele.<br>Ecco, ti rendo come una trebbia acuminata, nuova,<br>munita di molte punte;<br>tu trebbierai i monti e li stritolerai,<br>ridurrai i colli in pula.<br>Li vaglierai e il vento li porterà via,<br>il turbine li disperderà.<br>Tu, invece, gioirai nel Signore,<br>ti vanterai del Santo d'Israele.<br>I miseri e i poveri cercano acqua ma non c'è;<br>la loro lingua è riarsa per la sete.<br>Io, il Signore, risponderò loro,<br>io, Dio d'Israele, non li abbandonerò.<br>Farò scaturire fiumi su brulle colline,<br>fontane in mezzo alle valli;<br>cambierò il deserto in un lago d'acqua,<br>la terra arida in zona di sorgenti.<br>Nel deserto pianterò cedri,<br>acacie, mirti e ulivi;<br>nella steppa porrò cipressi,<br>olmi e abeti;<br>perché vedano e sappiano,<br>considerino e comprendano a un tempo<br>che questo ha fatto la mano del Signore,<br>lo ha creato il Santo d'Israele.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 144 (145)",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Il Signore è misericordioso e grande nell'amore.</strong><br>O Dio, mio re, voglio esaltarti<br>e benedire il tuo nome in eterno e per sempre.<br>Buono è il Signore verso tutti,<br>la sua tenerezza si espande su tutte le creature. <span class=\"rosso\">R.</span><br><br>Ti lodino, Signore, tutte le tue opere<br>e ti benedicano i tuoi fedeli.<br>Dicano la gloria del tuo regno<br>e parlino della tua potenza. <span class=\"rosso\">R.</span><br><br>Facciano conoscere agli uomini le tue imprese<br>e la splendida gloria del tuo regno.<br>Il tuo regno è un regno eterno,<br>il tuo dominio si estende per tutte le generazioni. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Stillate, cieli, dall’alto<br>e le nubi facciano piovere il Giusto;<br>si apra la terra<br>e germogli il Salvatore. (Cf. Is 45,8)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Non ci fu uomo più grande di Giovanni Battista.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 11,11-15<br><br>In quel tempo, Gesù disse alle folle:<br>«In verità io vi dico: fra i nati da donna non è sorto alcuno più grande di Giovanni il Battista; ma il più piccolo nel regno dei cieli è più grande di lui.<br>Dai giorni di Giovanni il Battista fino ad ora, il regno dei cieli subisce violenza e i violenti se ne impadroniscono.<br>Tutti i Profeti e la Legge infatti hanno profetato fino a Giovanni. E, se volete comprendere, è lui quell'Elìa che deve venire. Chi ha orecchi, ascolti!».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Accogli, o Signore, il pane e il vino,<br>dono della tua benevolenza,<br>e concedi che il nostro sacrificio spirituale<br>compiuto nel tempo<br>sia per noi pegno della redenzione eterna.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>L’offerta che ti presentiamo, o Signore,<br>ottenga ai tuoi fedeli i doni dell’unità e della pace.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Viviamo in questo mondo con giustizia e pietà,<br>nell'attesa che si compia la beata speranza<br>e venga nella gloria il nostro Dio. (Cf. Tt 2,12-13)<br><br><span class=\"rosso\">Oppure:</span><br><br>Il regno dei cieli subisce violenza<br>e i violenti se ne impadroniscono. (Mt 11,12)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>La partecipazione a questo sacramento,<br>che a noi pellegrini sulla terra<br>rivela il senso cristiano della vita,<br>ci sostenga, o Signore, nel nostro cammino<br>e ci guidi ai beni eterni.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>O Signore, che ci nutri di Cristo, pane vivo,<br>formaci alla scuola di Cristo maestro,<br>perché conosciamo la tua verità<br>e la viviamo nella carità fraterna.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    },
-    {
-     "titolo": "BEATA VERGINE MARIA DI LORETO - MEMORIA FACOLTATIVA",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Stillate, cieli, dall’alto, le nubi facciano piovere il Giusto;<br>si apra la terra e germogli il Salvatore. (Cf. Is 45,8)<br><br><span class=\"rosso\">Oppure:</span><br><br>L’angelo disse a Maria: «Hai trovato grazia presso Dio.<br>Ecco, concepirai e partorirai un figlio<br>e lo chiamerai Figlio dell’Altissimo». (Cf. Lc 1,30-32)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>O Dio, che all’annuncio dell’angelo<br>hai voluto che il tuo Verbo si facesse uomo<br>nel grembo della Vergine Maria,<br>concedi a noi, che la riconosciamo vera Madre di Dio,<br>di godere presso di te della sua intercessione.<br>Per il nostro Signore Gesù Cristo.<br><br><span class=\"rosso\">Oppure:</span><br><br>O Dio, che portando a compimento le promesse fatte ai Padri,<br>hai scelto la beata Vergine Maria<br>perché diventasse Madre del Salvatore,<br>donaci di seguire gli esempi della Tuttasanta,<br>che a te piacque per l’umiltà<br>e con l’obbedienza giovò alla nostra redenzione.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Io sono il tuo redentore, il Santo d'Israele.",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaìa<br>Is 41,13-20<br><br>Io sono il Signore, tuo Dio,<br>che ti tengo per la destra<br>e ti dico: «Non temere, io ti vengo in aiuto».<br>Non temere, vermiciattolo di Giacobbe,<br>larva d'Israele;<br>io vengo in tuo aiuto - oràcolo del Signore -,<br>tuo redentore è il Santo d'Israele.<br>Ecco, ti rendo come una trebbia acuminata, nuova,<br>munita di molte punte;<br>tu trebbierai i monti e li stritolerai,<br>ridurrai i colli in pula.<br>Li vaglierai e il vento li porterà via,<br>il turbine li disperderà.<br>Tu, invece, gioirai nel Signore,<br>ti vanterai del Santo d'Israele.<br>I miseri e i poveri cercano acqua ma non c'è;<br>la loro lingua è riarsa per la sete.<br>Io, il Signore, risponderò loro,<br>io, Dio d'Israele, non li abbandonerò.<br>Farò scaturire fiumi su brulle colline,<br>fontane in mezzo alle valli;<br>cambierò il deserto in un lago d'acqua,<br>la terra arida in zona di sorgenti.<br>Nel deserto pianterò cedri,<br>acacie, mirti e ulivi;<br>nella steppa porrò cipressi,<br>olmi e abeti;<br>perché vedano e sappiano,<br>considerino e comprendano a un tempo<br>che questo ha fatto la mano del Signore,<br>lo ha creato il Santo d'Israele.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 144 (145)",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Il Signore è misericordioso e grande nell'amore.</strong><br>O Dio, mio re, voglio esaltarti<br>e benedire il tuo nome in eterno e per sempre.<br>Buono è il Signore verso tutti,<br>la sua tenerezza si espande su tutte le creature. <span class=\"rosso\">R.</span><br><br>Ti lodino, Signore, tutte le tue opere<br>e ti benedicano i tuoi fedeli.<br>Dicano la gloria del tuo regno<br>e parlino della tua potenza. <span class=\"rosso\">R.</span><br><br>Facciano conoscere agli uomini le tue imprese<br>e la splendida gloria del tuo regno.<br>Il tuo regno è un regno eterno,<br>il tuo dominio si estende per tutte le generazioni. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Stillate, cieli, dall’alto<br>e le nubi facciano piovere il Giusto;<br>si apra la terra<br>e germogli il Salvatore. (Cf. Is 45,8)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Non ci fu uomo più grande di Giovanni Battista.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 11,11-15<br><br>In quel tempo, Gesù disse alle folle:<br>«In verità io vi dico: fra i nati da donna non è sorto alcuno più grande di Giovanni il Battista; ma il più piccolo nel regno dei cieli è più grande di lui.<br>Dai giorni di Giovanni il Battista fino ad ora, il regno dei cieli subisce violenza e i violenti se ne impadroniscono.<br>Tutti i Profeti e la Legge infatti hanno profetato fino a Giovanni. E, se volete comprendere, è lui quell'Elìa che deve venire. Chi ha orecchi, ascolti!».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Accogli, o Padre, questi doni<br>e con la tua potenza trasformali nel sacramento di salvezza<br>nel quale è offerto il vero Agnello prefigurato nei sacrifici dei Padri,<br>il tuo Figlio Geù Cristo,<br>nato in modo ineffabile da Madre sempre Vergine.<br>Egli vive e regna nei secoli dei secoli.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Ecco, la Vergine concepirà e darà alla luce un figlio:<br>lo chiamerà Emmanuele, Dio con noi. (Cf. Is 7,14)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>I santi misteri che abbiamo ricevuto, Signore Dio nostro,<br>manifestino sempre in noi la tua misericordia,<br>perché, celebrando con vera fede la memoria della Vergine Madre,<br>siamo salvati per l’incarnazione del tuo Figlio.<br>Egli vive e regna nei secoli dei secoli.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "20261211": {
-   "data": "2026-12-11",
-   "dataLabel": "11 Dicembre 2026",
-   "giorno": "Venerdì della II settimana di Avvento",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261211",
-   "messe": [
-    {
-     "titolo": "Venerdì della II settimana di Avvento",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Ecco, il Signore verrà con splendore<br>a visitare il suo popolo nella pace<br>per fargli dono della vita eterna.</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Rafforza, o Padre, la nostra vigilanza<br>nell’attesa del tuo Figlio,<br>perché, illuminati dalla sua parola di salvezza,<br>andiamo incontro a lui con le lampade accese.<br>Egli è Dio, e vive e regna con te.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Se tu avessi prestato attenzione ai miei comandi!",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaia<br>Is 48,17-19<br><br>Così dice il Signore, tuo redentore,<br>il Santo d'Israele:<br>«Io sono il Signore, tuo Dio,<br>che ti insegno per il tuo bene,<br>che ti guido per la strada su cui devi andare.<br>Se avessi prestato attenzione ai miei comandi,<br>il tuo benessere sarebbe come un fiume,<br>la tua giustizia come le onde del mare.<br>La tua discendenza sarebbe come la sabbia<br>e i nati dalle tue viscere come i granelli d'arena.<br>Non sarebbe mai radiato né cancellato<br>il suo nome davanti a me».<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 1",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Chi ti segue, Signore, avrà la luce della vita.</strong><br>Beato l'uomo che non entra nel consiglio dei malvagi,<br>non resta nella via dei peccatori<br>e non siede in compagnia degli arroganti,<br>ma nella legge del Signore trova la sua gioia,<br>la sua legge medita giorno e notte. <span class=\"rosso\">R</span>.<br><br>È come albero piantato lungo corsi d'acqua,<br>che dà frutto a suo tempo:<br>le sue foglie non appassiscono<br>e tutto quello che fa, riesce bene. <span class=\"rosso\">R.</span><br><br>Non così, non così i malvagi,<br>ma come pula che il vento disperde;<br>poiché il Signore veglia sul cammino dei giusti,<br>mentre la via dei malvagi va in rovina. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Il Signore viene, andiamogli incontro:<br>egli è il principe della pace.<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Non ascoltano né Giovanni né il Figlio dell'uomo.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 11,16-19<br><br>In quel tempo, Gesù disse alle folle:<br>«A chi posso paragonare questa generazione? È simile a bambini che stanno seduti in piazza e, rivolti ai compagni, gridano:<br>\"Vi abbiamo suonato il flauto e non avete ballato, abbiamo cantato un lamento e non vi siete battuti il petto!\".<br>È venuto Giovanni, che non mangia e non beve, e dicono: \"È indemoniato\". È venuto il Figlio dell'uomo, che mangia e beve, e dicono: \"Ecco, è un mangione e un beone, un amico di pubblicani e di peccatori\".<br>Ma la sapienza è stata riconosciuta giusta per le opere che essa compie».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Guarda con benevolenza, o Signore,<br>alle preghiere e al sacrificio<br>che umilmente ti presentiamo:<br>all’estrema povertà dei nostri meriti<br>supplisca l’aiuto della tua misericordia.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>Il sacrificio che offriamo alla tua maestà, Signore,<br>giovi alla nostra salvezza<br>e sia gradito al tuo amore di Padre.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Aspettiamo il nostro Salvatore Gesù Cristo:<br>egli trasfigurerà il nostro corpo mortale<br>a immagine del suo corpo glorioso. (Cf. Fil 3,20-21)<br><br><span class=\"rosso\">Oppure:</span><br><br>Il Figlio dell'uomo è amico di pubblicani e di peccatori.<br>La sapienza è stata riconosciuta giusta<br>per le opere che essa compie. (Cf. Mt 11,19)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Saziati del cibo spirituale, o Signore,<br>a te innalziamo la nostra supplica:<br>per la partecipazione a questo sacramento,<br>insegnaci a valutare con sapienza i beni della terra<br>e a tenere fisso lo sguardo su quelli del cielo.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>Nutriti con il pane del cielo,<br>umilmente ti preghiamo, Signore:<br>fa’ che otteniamo il perdono delle colpe,<br>la salute del corpo,<br>la grazia e la gloria eterna dell’anima.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    },
-    {
-     "titolo": "SAN DAMASO I, PAPA - MEMORIA FACOLTATIVA",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Il Signore lo ha scelto come sommo sacerdote,<br>gli ha aperto i suoi tesori<br>e lo ha ricolmato di ogni benedizione.<br><br><span class=\"rosso\">Oppure:</span><br><br>Ecco il sommo sacerdote che nella sua vita piacque a Dio.<br>Il Signore lo ha reso grande<br>in mezzo al suo popolo. (Cf. Sir 50,1; 44,16.22)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Concedi a noi, o Signore,<br>di celebrare sempre i meriti dei tuoi martiri<br>che il santo papa Damaso ci insegnò ad amare e custodire.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Se tu avessi prestato attenzione ai miei comandi!",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaia<br>Is 48,17-19<br><br>Così dice il Signore, tuo redentore,<br>il Santo d'Israele:<br>«Io sono il Signore, tuo Dio,<br>che ti insegno per il tuo bene,<br>che ti guido per la strada su cui devi andare.<br>Se avessi prestato attenzione ai miei comandi,<br>il tuo benessere sarebbe come un fiume,<br>la tua giustizia come le onde del mare.<br>La tua discendenza sarebbe come la sabbia<br>e i nati dalle tue viscere come i granelli d'arena.<br>Non sarebbe mai radiato né cancellato<br>il suo nome davanti a me».<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 1",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Chi ti segue, Signore, avrà la luce della vita.</strong><br>Beato l'uomo che non entra nel consiglio dei malvagi,<br>non resta nella via dei peccatori<br>e non siede in compagnia degli arroganti,<br>ma nella legge del Signore trova la sua gioia,<br>la sua legge medita giorno e notte. <span class=\"rosso\">R</span>.<br><br>È come albero piantato lungo corsi d'acqua,<br>che dà frutto a suo tempo:<br>le sue foglie non appassiscono<br>e tutto quello che fa, riesce bene. <span class=\"rosso\">R.</span><br><br>Non così, non così i malvagi,<br>ma come pula che il vento disperde;<br>poiché il Signore veglia sul cammino dei giusti,<br>mentre la via dei malvagi va in rovina. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Il Signore viene, andiamogli incontro:<br>egli è il principe della pace.<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Non ascoltano né Giovanni né il Figlio dell'uomo.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 11,16-19<br><br>In quel tempo, Gesù disse alle folle:<br>«A chi posso paragonare questa generazione? È simile a bambini che stanno seduti in piazza e, rivolti ai compagni, gridano:<br>\"Vi abbiamo suonato il flauto e non avete ballato, abbiamo cantato un lamento e non vi siete battuti il petto!\".<br>È venuto Giovanni, che non mangia e non beve, e dicono: \"È indemoniato\". È venuto il Figlio dell'uomo, che mangia e beve, e dicono: \"Ecco, è un mangione e un beone, un amico di pubblicani e di peccatori\".<br>Ma la sapienza è stata riconosciuta giusta per le opere che essa compie».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Accogli, o Signore, questo sacrificio del tuo popolo,<br>perché i doni che offriamo per la tua gloria in onore di san Damaso<br>siano per noi sorgente di salvezza eterna.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Il buon pastore dà la propria vita per le sue pecore. (Cf. Gv 10,11)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>I sacramenti che abbiamo ricevuto,<br>Signore Dio nostro,<br>accrescano in noi l’ardore della carità<br>che infiammò la vita di san Damaso<br>e lo spinse a donarsi instancabilmente per la tua Chiesa.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "20261212": {
-   "data": "2026-12-12",
-   "dataLabel": "12 Dicembre 2026",
-   "giorno": "SABATO DELLA II SETTIMANA DI AVVENTO",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261212",
-   "messe": [
-    {
-     "titolo": "SABATO DELLA II SETTIMANA DI AVVENTO",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Vieni, e fa' splendere il tuo volto su di noi,<br>o Signore, che siedi nei cieli, e noi saremo salvi. (Cf. Sal 79,4.2)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Sorga nei nostri cuori, Dio onnipotente,<br>lo splendore della tua gloria,<br>perché, vinta ogni oscurità della notte,<br>la venuta del tuo Figlio unigenito<br>manifesti al mondo che siamo figli della luce.<br>Egli è Dio, e vive e regna con te.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Elìa ritornerà.",
-       "versetto": "",
-       "html": "<p>Dal libro del Siràcide<br>Sir 48,1-4.9-11 (NV) [gr. 48,1-4.9-11b]<br><br>In quei giorni, sorse Elìa profeta, come un fuoco;<br>la sua parola bruciava come fiaccola.<br>Egli fece venire su di loro la carestia<br>e con zelo li ridusse a pochi.<br>Per la parola del Signore chiuse il cielo<br>e così fece scendere per tre volte il fuoco.<br>Come ti rendesti glorioso, Elìa, con i tuoi prodigi!<br>E chi può vantarsi di esserti uguale?<br>Tu sei stato assunto in un turbine di fuoco,<br>su un carro di cavalli di fuoco;<br>tu sei stato designato a rimproverare i tempi futuri,<br>per placare l'ira prima che divampi,<br>per ricondurre il cuore del padre verso il figlio<br>e ristabilire le tribù di Giacobbe.<br>Beati coloro che ti hanno visto<br>e si sono addormentati nell'amore.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 79 (80)",
-       "html": "<p><strong><span class=\"rosso\">R. </span>Fa' splendere il tuo volto, Signore, e noi saremo salvi.</strong><br>Tu, pastore d'Israele, ascolta.<br>Seduto sui cherubini, risplendi.<br>Risveglia la tua potenza<br>e vieni a salvarci. <span class=\"rosso\">R.</span><br><br>Dio degli eserciti, ritorna!<br>Guarda dal cielo e vedi<br>e visita questa vigna,<br>proteggi quello che la tua destra ha piantato,<br>il figlio dell'uomo che per te hai reso forte. <span class=\"rosso\">R.</span><br><br>Sia la tua mano sull'uomo della tua destra,<br>sul figlio dell'uomo che per te hai reso forte.<br>Da te mai più ci allontaneremo,<br>facci rivivere e noi invocheremo il tuo nome. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Preparate la via del Signore,<br>raddrizzate i suoi sentieri!<br>Ogni uomo vedrà la salvezza di Dio! (Lc 3,4.6)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Elìa è già venuto, e non l'hanno riconosciuto.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 17,10-13<br><br>Mentre scendevano dal monte, i discepoli domandarono a Gesù: «Perché dunque gli scribi dicono che prima deve venire Elìa?».<br>Ed egli rispose: «Sì, verrà Elìa e ristabilirà ogni cosa. Ma io vi dico: Elìa è già venuto e non l'hanno riconosciuto; anzi, hanno fatto di lui quello che hanno voluto. Così anche il Figlio dell'uomo dovrà soffrire per opera loro».<br>Allora i discepoli compresero che egli parlava loro di Giovanni il Battista.<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Sempre si rinnovi, o Signore,<br>l’offerta di questo sacrificio<br>che attua il santo mistero da te istituito,<br>e con la sua divina potenza<br>renda efficace in noi l’opera della salvezza.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>Portando all’altare i nostri doni,<br>supplichiamo la tua clemenza, o Signore,<br>perché da questo sacrificio salga a te la lode perfetta<br>e scenda su di noi la pienezza della tua grazia.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>«Ecco, io vengo presto e ho con me il mio salario», dice il Signore,<br>«per rendere a ciascuno secondo le sue opere». (Ap 22,12)<br><br><span class=\"rosso\">Oppure:</span><br><br>Elìa è già venuto e non l'hanno riconosciuto.<br>Così anche il Figlio dell'uomo. (Mt 17,12)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Imploriamo, o Signore, la tua misericordia:<br>la forza divina di questo sacramento<br>ci purifichi dal peccato<br>e ci prepari alle feste del Natale.<br>Per Cristo nostro Signore.<br><br><span class=\"rosso\">Oppure:</span><br><br>Custodisci in noi il tuo dono, o Signore,<br>e il sacramento che abbiamo ricevuto dalla tua bontà<br>diventi per noi sorgente di salvezza e di pace.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    },
-    {
-     "titolo": "BEATA VERGINE MARIA DI GUADALUPE – MEMORIA FACOLTATIVA",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Stillate, cieli, dall’alto, le nubi facciano piovere il Giusto;<br>si apra la terra e germogli il Salvatore. (Cf. Is 45,8)<br><br><span class=\"rosso\">Oppure:</span><br><br>L’angelo disse a Maria: «Hai trovato grazia presso Dio.<br>Ecco, concepirai e partorirai un figlio<br>e lo chiamerai Figlio dell’Altissimo». (Cf. Lc 1,30-32)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>O Dio, Padre di misericordia, che hai affidato il tuo popolo<br>alla materna protezione della santissima Madre del tuo Figlio,<br>fa’ che tutti coloro che invocano<br>la beata Vergine di Guadalupe<br>ricerchino con fede più ardente il progresso dei popoli<br>sulla via della giustizia e della pace.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Elìa ritornerà.",
-       "versetto": "",
-       "html": "<p>Dal libro del Siràcide<br>Sir 48,1-4.9-11 (NV) [gr. 48,1-4.9-11b]<br><br>In quei giorni, sorse Elìa profeta, come un fuoco;<br>la sua parola bruciava come fiaccola.<br>Egli fece venire su di loro la carestia<br>e con zelo li ridusse a pochi.<br>Per la parola del Signore chiuse il cielo<br>e così fece scendere per tre volte il fuoco.<br>Come ti rendesti glorioso, Elìa, con i tuoi prodigi!<br>E chi può vantarsi di esserti uguale?<br>Tu sei stato assunto in un turbine di fuoco,<br>su un carro di cavalli di fuoco;<br>tu sei stato designato a rimproverare i tempi futuri,<br>per placare l'ira prima che divampi,<br>per ricondurre il cuore del padre verso il figlio<br>e ristabilire le tribù di Giacobbe.<br>Beati coloro che ti hanno visto<br>e si sono addormentati nell'amore.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 79 (80)",
-       "html": "<p><strong><span class=\"rosso\">R.</span> Fa’ splendere il tuo volto, Signore, e noi saremo salvi.</strong><br>Tu, pastore d’Israele, ascolta,<br>tu che guidi Giuseppe come un gregge.<br>Seduto sui cherubini, risplendi<br>davanti a Èfraim, Beniamino e Manasse.<br>Risveglia la tua potenza<br>e vieni a salvarci. <span class=\"rosso\">R.</span><br><br>Signore, Dio degli eserciti,<br>fino a quando fremerai di sdegno<br>contro le preghiere del tuo popolo?<br>Tu ci nutri con pane di lacrime,<br>ci fai bere lacrime in abbondanza.<br>Ci hai fatto motivo di contesa per i vicini<br>e i nostri nemici ridono di noi. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Preparate la via del Signore,<br>raddrizzate i suoi sentieri!<br>Ogni uomo vedrà la salvezza di Dio. (Lc 3,4.6)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Elìa è già venuto, e non l'hanno riconosciuto.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 17,10-13<br><br>Mentre scendevano dal monte, i discepoli domandarono a Gesù: «Perché dunque gli scribi dicono che prima deve venire Elìa?».<br>Ed egli rispose: «Sì, verrà Elìa e ristabilirà ogni cosa. Ma io vi dico: Elìa è già venuto e non l'hanno riconosciuto; anzi, hanno fatto di lui quello che hanno voluto. Così anche il Figlio dell'uomo dovrà soffrire per opera loro».<br>Allora i discepoli compresero che egli parlava loro di Giovanni il Battista.<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Accogli, o Padre, questi doni<br>e con la tua potenza trasformali nel sacramento di salvezza<br>nel quale è offerto il vero Agnello prefigurato nei sacrifici dei Padri,<br>il tuo Figlio Geù Cristo,<br>nato in modo ineffabile da Madre sempre Vergine.<br>Egli vive e regna nei secoli dei secoli.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Ecco, la Vergine concepirà e darà alla luce un figlio:<br>lo chiamerà Emmanuele, Dio con noi. (Cf. Is 7,14)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>I santi misteri che abbiamo ricevuto, Signore Dio nostro,<br>manifestino sempre in noi la tua misericordia,<br>perché, celebrando con vera fede la memoria della Vergine Madre,<br>siamo salvati per l’incarnazione del tuo Figlio.<br>Egli vive e regna nei secoli dei secoli.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "20261213": {
-   "data": "2026-12-13",
-   "dataLabel": "13 Dicembre 2026",
-   "giorno": "III DOMENICA DI AVVENTO - ANNO B",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261213",
-   "messe": [
-    {
-     "titolo": "",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Rallegratevi sempre nel Signore, ve lo ripeto:<br>rallegratevi. Il Signore è vicino! (Cf. Fil 4,4.5)<br><br><span class=\"rosso\">Non si dice il Gloria.</span></p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Guarda, o Padre, il tuo popolo,<br>che attende con fede il Natale del Signore,<br>e fa’ che giunga a celebrare con rinnovata esultanza<br>il grande mistero della salvezza.<br>Per il nostro Signore Gesù Cristo.<br><br><span class=\"rosso\">Oppure:</span><br><br>O Dio, che chiami gli umili e i poveri<br>a entrare nel tuo regno di pace,<br>fa’ germogliare tra noi la tua giustizia,<br>perché viviamo nella gioia l’attesa del Salvatore che viene.<br>Egli è Dio, e vive e regna con te.<br><br><span class=\"rosso\">Si dice il Credo.</span></p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Gioisco pienamente nel Signore.",
-       "versetto": "",
-       "html": "<p>Dal libro del profeta Isaìa<br>Is 61,1-2.10-11<br><br>Lo spirito del Signore Dio è su di me,<br>perché il Signore mi ha consacrato con l'unzione;<br>mi ha mandato a portare il lieto annuncio ai miseri,<br>a fasciare le piaghe dei cuori spezzati,<br>a proclamare la libertà degli schiavi,<br>la scarcerazione dei prigionieri,<br>a promulgare l'anno di grazia del Signore.<br>Io gioisco pienamente nel Signore,<br>la mia anima esulta nel mio Dio,<br>perché mi ha rivestito delle vesti della salvezza,<br>mi ha avvolto con il mantello della giustizia,<br>come uno sposo si mette il diadema<br>e come una sposa si adorna di gioielli.<br>Poiché, come la terra produce i suoi germogli<br>e come un giardino fa germogliare i suoi semi,<br>così il Signore Dio farà germogliare la giustizia<br>e la lode davanti a tutte le genti.<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Da Lc 1,46-50.53-54",
-       "html": "<p><strong><span class=\"rosso\">R.</span> La mia anima esulta nel mio Dio.</strong><br>L'anima mia magnifica il Signore<br>e il mio spirito esulta in Dio, mio salvatore,<br>perché ha guardato l'umiltà della sua serva.<br>D'ora in poi tutte le generazioni mi chiameranno beata. <span class=\"rosso\">R.</span><br><br>Grandi cose ha fatto per me l'Onnipotente<br>e Santo è il suo nome;<br>di generazione in generazione la sua misericordia<br>per quelli che lo temono. <span class=\"rosso\">R.</span><br><br>Ha ricolmato di beni gli affamati,<br>ha rimandato i ricchi a mani vuote.<br>Ha soccorso Israele, suo servo,<br>ricordandosi della sua misericordia. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Seconda Lettura",
-       "sottotitolo": "Spirito, anima e corpo si conservino irreprensibili per la venuta del Signore.",
-       "versetto": "",
-       "html": "<p>Dalla prima lettera di san Paolo apostolo ai Tessalonicési<br>1Ts 5,16-24<br><br>Fratelli, siate sempre lieti, pregate ininterrottamente, in ogni cosa rendete grazie: questa infatti è volontà di Dio in Cristo Gesù verso di voi. Non spegnete lo Spirito, non disprezzate le profezie. Vagliate ogni cosa e tenete ciò che è buono. Astenetevi da ogni specie di male. Il Dio della pace vi santifichi interamente, e tutta la vostra persona, spirito, anima e corpo, si conservi irreprensibile per la venuta del Signore nostro Gesù Cristo. Degno di fede è colui che vi chiama: egli farà tutto questo!<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Lo Spirito del Signore è sopra di me;<br>mi ha mandato a portare ai poveri il lieto annuncio. (Lc 4,18)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "In mezzo a voi sta uno che voi non conoscete.",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Giovanni<br>Gv 1,6-8.19-28<br><br>Venne un uomo mandato da Dio:<br>il suo nome era Giovanni.<br>Egli venne come testimone per dare testimonianza alla luce,<br>perché tutti credessero per mezzo di lui.<br>Non era lui la luce,<br>ma doveva dare testimonianza alla luce.<br>Questa è la testimonianza di Giovanni,<br>quando i Giudei gli inviarono da Gerusalemme sacerdoti e levìti a interrogarlo:<br>«Tu, chi sei?». Egli confessò e non negò. Confessò: «Io non sono il Cristo». Allora gli chiesero: «Chi sei, dunque? Sei tu Elia?». «Non lo sono», disse. «Sei tu il profeta?». «No», rispose. Gli dissero allora: «Chi sei? Perché possiamo dare una risposta a coloro che ci hanno mandato. Che cosa dici di te stesso?».<br>Rispose: «Io sono voce di uno che grida nel deserto: Rendete diritta la via del Signore, come disse il profeta Isaìa».<br>Quelli che erano stati inviati venivano dai farisei.<br>Essi lo interrogarono e gli dissero: «Perché dunque tu battezzi, se non sei il Cristo, né Elia, né il profeta?». Giovanni rispose loro: «Io battezzo nell'acqua. In mezzo a voi sta uno che voi non conoscete, colui che viene dopo di me: a lui io non sono degno di slegare il laccio del sandalo».<br>Questo avvenne in Betània, al di là del Giordano, dove Giovanni stava battezzando.<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Sempre si rinnovi, o Signore,<br>l’offerta di questo sacrificio<br>che attua il santo mistero da te istituito,<br>e con la sua divina potenza<br>renda efficace in noi l’opera della salvezza.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Dite agli smarriti di cuore: «Coraggio, non temete!<br>Ecco il vostro Dio. Egli viene a salvarvi». (Cf. Is 35,4)<br><br><span class=\"rosso\">Oppure:</span><br><br>In mezzo a voi sta uno che voi non conoscete:<br>a lui non sono degno di slegare il laccio del sandalo. (Gv 1,26-27)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Imploriamo, o Signore, la tua misericordia:<br>la forza divina di questo sacramento<br>ci purifichi dal peccato<br>e ci prepari alle feste ormai vicine.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "20261214": {
-   "data": "2026-12-14",
-   "dataLabel": "14 Dicembre 2026",
-   "giorno": "SAN GIOVANNI DELLA CROCE, PRESBITERO E DOTTORE DELLA CHIESA – MEMORIA",
-   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261214",
-   "messe": [
-    {
-     "titolo": "",
-     "sezioni": [
-      {
-       "titolo": "Antifona",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Non ci sia per me altro vanto che nella croce del Signore nostro Gesù Cristo,<br>per mezzo della quale il mondo per me è stato crocifisso, come io per il mondo. (Cf. Gal 6,14)</p>"
-      },
-      {
-       "titolo": "Colletta",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>O Dio,<br>che hai reso il santo presbitero Giovanni <span class=\"rosso\">[</span>della Croce<span class=\"rosso\">]</span><br>maestro della rinuncia perfetta di sé<br>e appassionato discepolo della croce,<br>concedi a noi di restare sempre saldi nella sua imitazione<br>per giungere alla contemplazione eterna della tua gloria.<br>Per il nostro Signore Gesù Cristo.</p>"
-      },
-      {
-       "titolo": "Prima Lettura",
-       "sottotitolo": "Una stella spunta da Giacobbe.",
-       "versetto": "",
-       "html": "<p>Dal libro dei Numeri<br>Nm 24,2-7.15-17b<br><br>In quei giorni, Balaam alzò gli occhi e vide Israele accampato, tribù per tribù. Allora lo spirito di Dio fu sopra di lui. Egli pronunciò il suo poema e disse:<br>«Oracolo di Balaam, figlio di Beor,<br>e oracolo dell’uomo dall’occhio penetrante;<br>oracolo di chi ode le parole di Dio,<br>di chi vede la visione dell’Onnipotente,<br>cade e gli è tolto il velo dagli occhi.<br>Come sono belle le tue tende, Giacobbe,<br>le tue dimore, Israele!<br>Si estendono come vallate,<br>come giardini lungo un fiume,<br>come àloe, che il Signore ha piantato,<br>come cedri lungo le acque.<br>Fluiranno acque dalle sue secchie<br>e il suo seme come acque copiose.<br>Il suo re sarà più grande di Agag<br>e il suo regno sarà esaltato».<br>Egli pronunciò il suo poema e disse:<br>«Oracolo di Balaam, figlio di Beor,<br>oracolo dell’uomo dall’occhio penetrante,<br>oracolo di chi ode le parole di Dio<br>e conosce la scienza dell’Altissimo,<br>di chi vede la visione dell’Onnipotente,<br>cade e gli è tolto il velo dagli occhi.<br>Io lo vedo, ma non ora,<br>io lo contemplo, ma non da vicino:<br>una stella spunta da Giacobbe<br>e uno scettro sorge da Israele».<br><br>Parola di Dio.</p>"
-      },
-      {
-       "titolo": "Salmo Responsoriale",
-       "sottotitolo": "",
-       "versetto": "Dal Sal 24 (25)",
-       "html": "<p><strong><span class=\"rosso\">R. </span>Fammi conoscere, Signore, le tue vie.</strong><br><span class=\"rosso\">Oppure:</span><br><strong><span class=\"rosso\">R.</span> Sei tu, Signore, la via della vita.</strong><br><br>Fammi conoscere, Signore, le tue vie,<br>insegnami i tuoi sentieri.<br>Guidami nella tua fedeltà e istruiscimi,<br>perché sei tu il Dio della mia salvezza.<span class=\"rosso\"> R.</span><br><br>Ricòrdati, Signore, della tua misericordia<br>e del tuo amore, che è da sempre.<br>Ricòrdati di me nella tua misericordia,<br>per la tua bontà, Signore. <span class=\"rosso\">R.</span><br><br>Buono e retto è il Signore,<br>indica ai peccatori la via giusta;<br>guida i poveri secondo giustizia,<br>insegna ai poveri la sua via. <span class=\"rosso\">R.</span></p>"
-      },
-      {
-       "titolo": "Acclamazione al Vangelo",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Alleluia, alleluia.<br><br>Mostraci, Signore, la tua misericordia<br>e donaci la tua salvezza. (Sal 85,8)<br><br>Alleluia.</p>"
-      },
-      {
-       "titolo": "Vangelo",
-       "sottotitolo": "Il battesimo di Giovanni da dove veniva?",
-       "versetto": "",
-       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 21,23-27<br><br>In quel tempo, Gesù entrò nel tempio e, mentre insegnava, gli si avvicinarono i capi dei sacerdoti e gli anziani del popolo e dissero: «Con quale autorità fai queste cose? E chi ti ha dato questa autorità?».<br>Gesù rispose loro: «Anch’io vi farò una sola domanda. Se mi rispondete, anch’io vi dirò con quale autorità faccio questo. Il battesimo di Giovanni da dove veniva? Dal cielo o dagli uomini?».<br>Essi discutevano fra loro dicendo: «Se diciamo: “Dal cielo”, ci risponderà: “Perché allora non gli avete creduto?”. Se diciamo: “Dagli uomini”, abbiamo paura della folla, perché tutti considerano Giovanni un profeta».<br>Rispondendo a Gesù dissero: «Non lo sappiamo». Allora anch’egli disse loro: «Neanch’io vi dico con quale autorità faccio queste cose».<br><br>Parola del Signore.</p>"
-      },
-      {
-       "titolo": "Sulle offerte",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>Accogli, Dio onnipotente,<br>il sacrificio che ti offriamo nella memoria di san Giovanni <span class=\"rosso\">[</span>della Croce<span class=\"rosso\">]</span>,<br>e donaci di testimoniare nella santità della vita<br>la passione del Signore che celebriamo nel mistero.<br>Per Cristo nostro Signore.</p>"
-      },
-      {
-       "titolo": "Antifona alla comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>«Se qualcuno vuol venire dietro a me, rinneghi se stesso,<br>prenda la sua croce e mi segua», dice il Signore. (Mt 16,24)</p>"
-      },
-      {
-       "titolo": "Dopo la comunione",
-       "sottotitolo": "",
-       "versetto": "",
-       "html": "<p>O Dio, che in san Giovanni<span class=\"rosso\"> [</span>della Croce<span class=\"rosso\">]</span><br>ci hai dato un mirabile testimone del mistero della Croce<br>concedi che, rinvigoriti dalla comunione<br>a questo sacrificio,<br>aderiamo con piena fedeltà a Cristo<br>e operiamo nella Chiesa per la salvezza di tutti.<br>Per Cristo nostro Signore.</p>"
-      }
-     ]
-    }
-   ]
-  },
   "20261215": {
    "data": "2026-12-15",
    "dataLabel": "15 Dicembre 2026",
@@ -1078,7 +355,7 @@
        "titolo": "Colletta",
        "sottotitolo": "",
        "versetto": "",
-       "html": "<p>Infondi nel nostro spirito la tua grazia, o Padre;<br>tu, che all’annuncio dell’angelo<br>ci hai rivelato l’incarnazione di Cristo tuo Figlio,<br>per la sua passione e la sua croce,<br>con l’intercessione della beata Vergine Maria,<br>guidaci alla gloria della risurrezione.<br>Per il nostro Signore Gesù Cristo.<br><br><span class=\"rosso\">Oppure:</span><br><br>Dio grande e misericordioso,<br>che tra gli umili poni la tua dimora,<br>concedi alla tua Chiesa la fecondità dello Spirito,<br>perché, sull’esempio di Maria,<br>accolga il Verbo della vita e, come madre gioiosa,<br>lo consegni all’attesa delle genti.<br>Per il nostro Signore Gesù Cristo.<br><br><span class=\"rosso\">Non si dice il Gloria.</span></p>"
+       "html": "<p>Infondi nel nostro spirito la tua grazia, o Padre;<br>tu, che all’annuncio dell’angelo<br>ci hai rivelato l’incarnazione di Cristo tuo Figlio,<br>per la sua passione e la sua croce,<br>con l’intercessione della beata Vergine Maria,<br>guidaci alla gloria della risurrezione.<br>Per il nostro Signore Gesù Cristo.<br><br><span class=\"rosso\">Oppure:</span><br><br>Dio grande e misericordioso,<br>che tra gli umili poni la tua dimora,<br>concedi alla tua Chiesa la fecondità dello Spirito,<br>perché, sull’esempio di Maria,<br>accolga il Verbo della vita e, come madre gioiosa,<br>lo consegni all’attesa delle genti.<br>Per il nostro Signore Gesù Cristo.</p>"
       },
       {
        "titolo": "Prima Lettura",
@@ -1109,6 +386,12 @@
        "sottotitolo": "Ecco concepirai un figlio e lo darai alla luce.",
        "versetto": "",
        "html": "<p>Dal Vangelo secondo Luca<br>Lc 1,26-38<br><br>In quel tempo, l'angelo Gabriele fu mandato da Dio in una città della Galilea, chiamata Nàzaret, a una vergine, promessa sposa di un uomo della casa di Davide, di nome Giuseppe. La vergine si chiamava Maria.<br>Entrando da lei, disse: «Rallègrati, piena di grazia: il Signore è con te».<br>A queste parole ella fu molto turbata e si domandava che senso avesse un saluto come questo. L'angelo le disse: «Non temere, Maria, perché hai trovato grazia presso Dio. Ed ecco, concepirai un figlio, lo darai alla luce e lo chiamerai Gesù. Sarà grande e verrà chiamato Figlio dell'Altissimo; il Signore Dio gli darà il trono di Davide suo padre e regnerà per sempre sulla casa di Giacobbe e il suo regno non avrà fine».<br>Allora Maria disse all'angelo: «Come avverrà questo, poiché non conosco uomo?». Le rispose l'angelo: «Lo Spirito Santo scenderà su di te e la potenza dell'Altissimo ti coprirà con la sua ombra. Perciò colui che nascerà sarà santo e sarà chiamato Figlio di Dio. Ed ecco, Elisabetta, tua parente, nella sua vecchiaia ha concepito anch'essa un figlio e questo è il sesto mese per lei, che era detta sterile: nulla è impossibile a Dio».<br>Allora Maria disse: «Ecco la serva del Signore: avvenga per me secondo la tua parola». E l'angelo si allontanò da lei.<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p><span class=\"rosso\">Si dice il Credo.</span></p>"
       },
       {
        "titolo": "Sulle offerte",
@@ -1261,6 +544,647 @@
        "sottotitolo": "",
        "versetto": "",
        "html": "<p>Ci rafforzi, o Signore,<br>la partecipazione al tuo sacramento,<br>perché con opere di giustizia<br>possiamo andare incontro al Salvatore che viene<br>e ottenere il premio della beatitudine eterna.<br>Per Cristo nostro Signore.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261223": {
+   "data": "2026-12-23",
+   "dataLabel": "23 Dicembre 2026",
+   "giorno": "Feria propria del 23 Dicembre",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261223",
+   "messe": [
+    {
+     "titolo": "",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Nascerà per noi un bambino<br>e il suo nome sarà: Dio potente;<br>in lui saranno benedette tutte le stirpi della terra. (Cf. Is 9,5; Sal 71,17)</p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Dio onnipotente ed eterno,<br>contemplando ormai vicina la nascita del tuo Figlio,<br>rivolgiamo a te la nostra preghiera:<br>ci soccorra nella nostra indegnità<br>il Verbo che si è fatto uomo<br>nascendo dalla Vergine Maria<br>e si è degnato di abitare in mezzo a noi.<br>Egli è Dio, e vive e regna con te.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Prima del giorno del Signore manderò il profeta Elìa.",
+       "versetto": "",
+       "html": "<p>Dal libro del profeta Malachìa<br>Ml 3,1-4.23-24<br><br>Così dice il Signore:<br>«Ecco, io manderò un mio messaggero a preparare la via davanti a me e subito entrerà nel suo tempio il Signore che voi cercate; e l'angelo dell'alleanza, che voi sospirate, eccolo venire, dice il Signore degli eserciti.<br>Chi sopporterà il giorno della sua venuta? Chi resisterà al suo apparire? Egli è come il fuoco del fonditore e come la lisciva dei lavandai. Siederà per fondere e purificare l'argento; purificherà i figli di Levi, li affinerà come oro e argento, perché possano offrire al Signore un'offerta secondo giustizia. Allora l'offerta di Giuda e di Gerusalemme sarà gradita al Signore come nei giorni antichi, come negli anni lontani.<br>Ecco, io invierò il profeta Elìa prima che giunga<br>il giorno grande e terribile del Signore:<br>egli convertirà il cuore dei padri verso i figli<br>e il cuore dei figli verso i padri,<br>perché io, venendo,<br>non colpisca<br>la terra con lo sterminio».<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 24 (25)",
+       "html": "<p><strong><span class=\"rosso\">R.</span> Leviamo il capo: è vicina la nostra salvezza.</strong><br>Fammi conoscere, Signore, le tue vie,<br>insegnami i tuoi sentieri.<br>Guidami nella tua fedeltà e istruiscimi,<br>perché sei tu il Dio della mia salvezza. <span class=\"rosso\">R.</span><br><br>Buono e retto è il Signore,<br>indica ai peccatori la via giusta;<br>guida i poveri secondo giustizia,<br>insegna ai poveri la sua via. <span class=\"rosso\">R.</span><br><br>Tutti i sentieri del Signore sono amore e fedeltà<br>per chi custodisce la sua alleanza e i suoi precetti.<br>Il Signore si confida con chi lo teme:<br>gli fa conoscere la sua alleanza. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>O Emmanuele, Dio con noi,<br>attesa dei popoli e loro liberatore:<br>vieni a salvarci con la tua presenza.<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Nascita di Giovanni Battista.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Luca<br>Lc 1,57-66<br><br>In quei giorni, per Elisabetta si compì il tempo del parto e diede alla luce un figlio. I vicini e i parenti udirono che il Signore aveva manifestato in lei la sua grande misericordia, e si rallegravano con lei.<br>Otto giorni dopo vennero per circoncidere il bambino e volevano chiamarlo con il nome di suo padre, Zaccarìa. Ma sua madre intervenne: «No, si chiamerà Giovanni». Le dissero: «Non c'è nessuno della tua parentela che si chiami con questo nome».<br>Allora domandavano con cenni a suo padre come voleva che si chiamasse. Egli chiese una tavoletta e scrisse: «Giovanni è il suo nome». Tutti furono meravigliati. All'istante gli si aprì la bocca e gli si sciolse la lingua, e parlava benedicendo Dio.<br>Tutti i loro vicini furono presi da timore, e per tutta la regione montuosa della Giudea si discorreva di tutte queste cose. Tutti coloro che le udivano, le custodivano in cuor loro, dicendo: «Che sarà mai questo bambino?». E davvero la mano del Signore era con lui.<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Questo sacrificio,<br>nel quale ci fu data la pienezza del culto divino,<br>sia per noi, o Signore,<br>riconciliazione perfetta con te,<br>perché con animo purificato<br>possiamo celebrare la nascita del nostro redentore.<br>Egli vive e regna nei secoli dei secoli.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Ecco: sto alla porta e busso.<br>Se qualcuno ascolta la mia voce e mi apre la porta,<br>io verrò da lui, cenerò con lui ed egli con me. (Ap 3,20)<br><br><span class=\"rosso\">Oppure:</span><br><br>A Zaccaria si sciolse la lingua e parlava benedicendo Dio.<br>Il popolo che udiva, diceva:<br>«Che sarà mai questo bambino?».<br>Davvero la mano del Signore era con lui. (Cf. Lc 1,64.66)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Signore, che ci hai saziati con il dono del cielo,<br>accordaci la tua pace,<br>perché siamo pronti<br>ad andare incontro con le lampade accese<br>al tuo amatissimo Figlio che viene.<br>Egli vive e regna nei secoli dei secoli.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261224": {
+   "data": "2026-12-24",
+   "dataLabel": "24 Dicembre 2026",
+   "giorno": "NATALE DEL SIGNORE (MESSA VESPERTINA NELLA VIGILIA) – SOLENNITÀ",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261224",
+   "messe": [
+    {
+     "titolo": "",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Oggi saprete che il Signore viene a salvarvi:<br>domani vedrete la sua gloria. (Cf. Es 16,6-7)<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Padre, che ci allieti ogni anno<br>con l’attesa della nostra redenzione,<br>concedi che possiamo guardare senza timore,<br>quando verrà come giudice, il tuo unigenito Figlio<br>che accogliamo in festa come redentore.<br>Egli è Dio, e vive e regna con te.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Il Signore troverà in te la sua delizia.",
+       "versetto": "",
+       "html": "<p>Dal libro del profeta Isaìa<br>Is 62,1-5<br><br>Per amore di Sion non tacerò,<br>per amore di Gerusalemme non mi concederò riposo,<br>finché non sorga come aurora la sua giustizia<br>e la sua salvezza non risplenda come lampada.<br>Allora le genti vedranno la tua giustizia,<br>tutti i re la tua gloria;<br>sarai chiamata con un nome nuovo,<br>che la bocca del Signore indicherà.<br>Sarai una magnifica corona nella mano del Signore,<br>un diadema regale nella palma del tuo Dio.<br>Nessuno ti chiamerà più Abbandonata,<br>né la tua terra sarà più detta Devastata,<br>ma sarai chiamata Mia Gioia<br>e la tua terra Sposata,<br>perché il Signore troverà in te la sua delizia<br>e la tua terra avrà uno sposo.<br>Sì, come un giovane sposa una vergine,<br>così ti sposeranno i tuoi figli;<br>come gioisce lo sposo per la sposa,<br>così il tuo Dio gioirà per te.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 88 (89)",
+       "html": "<p><strong><span class=\"rosso\">R. </span>Canterò per sempre l'amore del Signore.</strong><br>«Ho stretto un’alleanza con il mio eletto,<br>ho giurato a Davide, mio servo.<br>Stabilirò per sempre la tua discendenza,<br>di generazione in generazione edificherò il tuo trono». <span class=\"rosso\">R.</span><br><br>Beato il popolo che ti sa acclamare:<br>camminerà, Signore, alla luce del tuo volto;<br>esulta tutto il giorno nel tuo nome,<br>si esalta nella tua giustizia. <span class=\"rosso\">R.</span><br><br>«Egli mi invocherà: \"Tu sei mio padre,<br>mio Dio e roccia della mia salvezza\".<br>Gli conserverò sempre il mio amore,<br>la mia alleanza gli sarà fedele». <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Seconda Lettura",
+       "sottotitolo": "Testimonianza di Paolo a Cristo, figlio di Davide.",
+       "versetto": "",
+       "html": "<p>Dagli Atti degli Apostoli<br>At 13,16-17.22-25<br><br>Paolo, [giunto ad Antiòchia di Pisìdia, nella sinagoga,] si alzò e, fatto cenno con la mano, disse:<br>«Uomini d’Israele e voi timorati di Dio, ascoltate. Il Dio di questo popolo d’Israele scelse i nostri padri e rialzò il popolo durante il suo esilio in terra d’Egitto, e con braccio potente li condusse via di là.<br>Poi suscitò per loro Davide come re, al quale rese questa testimonianza: “Ho trovato Davide, figlio di Iesse, uomo secondo il mio cuore; egli adempirà tutti i miei voleri”.<br>Dalla discendenza di lui, secondo la promessa, Dio inviò, come salvatore per Israele, Gesù. Giovanni aveva preparato la sua venuta predicando un battesimo di conversione a tutto il popolo d’Israele.<br>Diceva Giovanni sul finire della sua missione: “Io non sono quello che voi pensate! Ma ecco, viene dopo di me uno, al quale io non sono degno di slacciare i sandali”».<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Domani sarà distrutto il peccato della terra<br>e regnerà su di noi il Salvatore del mondo.<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Genealogia di Gesù Cristo, figlio di Davide.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 1,1-25<br><br>Genealogia di Gesù Cristo figlio di Davide, figlio di Abramo.<br>Abramo generò Isacco, Isacco generò Giacobbe, Giacobbe generò Giuda e i suoi fratelli, Giuda generò Fares e Zara da Tamar, Fares generò Esrom, Esrom generò Aram, Aram generò Aminadàb, Aminadàb generò Naassòn, Naassòn generò Salmon, Salmon generò Booz da Racab, Booz generò Obed da Rut, Obed generò Iesse, Iesse generò il re Davide.<br>Davide generò Salomone da quella che era stata la moglie di Urìa, Salomone generò Roboamo, Roboamo generò Abìa, Abìa generò Asaf, Asaf generò Giòsafat, Giòsafat generò Ioram, Ioram generò Ozìa, Ozìa generò Ioatàm, Ioatàm generò Àcaz, Àcaz generò Ezechìa, Ezechìa generò Manasse, Manasse generò Amos, Amos generò Giosìa, Giosìa generò Ieconìa e i suoi fratelli, al tempo della deportazione in Babilonia.<br>Dopo la deportazione in Babilonia, Ieconìa generò Salatièl, Salatièl generò Zorobabele, Zorobabele generò Abiùd, Abiùd generò Eliachìm, Eliachìm generò Azor, Azor generò Sadoc, Sadoc generò Achim, Achim generò Eliùd, Eliùd generò Eleàzar, Eleàzar generò Mattan, Mattan generò Giacobbe, Giacobbe generò Giuseppe, lo sposo di Maria, dalla quale è nato Gesù, chiamato Cristo.<br>In tal modo, tutte le generazioni da Abramo a Davide sono quattordici, da Davide fino alla deportazione in Babilonia quattordici, dalla deportazione in Babilonia a Cristo quattordici.<br>Così fu generato Gesù Cristo: sua madre Maria, essendo promessa sposa di Giuseppe, prima che andassero a vivere insieme si trovò incinta per opera dello Spirito Santo. Giuseppe suo sposo, poiché era uomo giusto e non voleva accusarla pubblicamente, pensò di ripudiarla in segreto.<br>Mentre però stava considerando queste cose, ecco, gli apparve in sogno un angelo del Signore e gli disse: «Giuseppe, figlio di Davide, non temere di prendere con te Maria, tua sposa. Infatti il bambino che è generato in lei viene dallo Spirito Santo; ella darà alla luce un figlio e tu lo chiamerai Gesù: egli infatti salverà il suo popolo dai suoi peccati».<br>Tutto questo è avvenuto perché si compisse ciò che era stato detto dal Signore per mezzo del profeta: «Ecco, la vergine concepirà e darà alla luce un figlio: a lui sarà dato il nome di Emmanuele», che significa «Dio con noi».<br>Quando si destò dal sonno, Giuseppe fece come gli aveva ordinato l’angelo del Signore e prese con sé la sua sposa; senza che egli la conoscesse, ella diede alla luce un figlio ed egli lo chiamò Gesù.<br><br>Parola del Signore.<br><br><strong><span class=\"rosso\">Forma breve:</span></strong><br><br><em>Maria darà alla luce un figlio, e tu lo chiamerai Gesù.</em><br><br>Dal Vangelo secondo Matteo<br>Mt 1,18-25<br><br>Così fu generato Gesù Cristo: sua madre Maria, essendo promessa sposa di Giuseppe, prima che andassero a vivere insieme si trovò incinta per opera dello Spirito Santo. Giuseppe suo sposo, poiché era uomo giusto e non voleva accusarla pubblicamente, pensò di ripudiarla in segreto.<br>Mentre però stava considerando queste cose, ecco, gli apparve in sogno un angelo del Signore e gli disse: «Giuseppe, figlio di Davide, non temere di prendere con te Maria, tua sposa. Infatti il bambino che è generato in lei viene dallo Spirito Santo; ella darà alla luce un figlio e tu lo chiamerai Gesù: egli infatti salverà il suo popolo dai suoi peccati».<br>Tutto questo è avvenuto perché si compisse ciò che era stato detto dal Signore per mezzo del profeta: «Ecco, la vergine concepirà e darà alla luce un figlio: a lui sarà dato il nome di Emmanuele», che significa «Dio con noi».<br>Quando si destò dal sonno, Giuseppe fece come gli aveva ordinato l’angelo del Signore e prese con sé la sua sposa; senza che egli la conoscesse, ella diede alla luce un figlio ed egli lo chiamò Gesù.<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p><span class=\"rosso\">Si dice il </span>Credo. <span class=\"rosso\">Alle parole:</span> e per opera dello Spirito Santo... e si è fatto uomo <span class=\"rosso\">si genuflette.</span></p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Concedi al tuo popolo, o Signore,<br>di celebrare con rinnovato fervore questo sacrificio,<br>nella vigilia del grande giorno<br>che ha dato inizio alla nostra redenzione.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Si rivelerà la gloria del Signore<br>e tutti gli uomini vedranno la salvezza del nostro Dio. (Cf. Is 40,5)<br><br><span class=\"rosso\">Oppure:</span><br><br>Giuseppe, non temere: Maria darà alla luce un figlio<br>e tu lo chiamerai Gesù. Egli salverà il suo popolo. (Cf. Mt 1,20-21)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Concedi a noi, o Padre, di attingere nuova vita<br>da questa annuale memoria della nascita del tuo Figlio unigenito,<br>che si fa nostro cibo e bevanda nel sacramento di salvezza.<br>Egli vive e regna nei secoli dei secoli.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261225": {
+   "data": "2026-12-25",
+   "dataLabel": "25 Dicembre 2026",
+   "giorno": "NATALE DEL SIGNORE (MESSA NELLA NOTTE) – SOLENNITÀ",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261225",
+   "messe": [
+    {
+     "titolo": "NATALE DEL SIGNORE (MESSA NELLA NOTTE) – SOLENNITÀ",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Il Signore mi ha detto:<br>«Tu sei mio Figlio, io oggi ti ho generato». (Sal 2,7)<br><br><span class=\"rosso\">Oppure:</span><br><br>Rallegriamoci tutti nel Signore:<br>il nostro Salvatore è nato nel mondo.<br>Oggi la pace vera è scesa per noi dal cielo.<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Dio, che hai illuminato questa santissima notte<br>con lo splendore di Cristo, vera luce del mondo,<br>concedi a noi, che sulla terra contempliamo i suoi misteri,<br>di partecipare alla sua gloria nel cielo.<br>Egli è Dio, e vive e regna con te.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Ci è stato dato un figlio.",
+       "versetto": "",
+       "html": "<p>Dal libro del profeta Isaìa<br>Is 9,1-6<br><br>Il popolo che camminava nelle tenebre<br>ha visto una grande luce;<br>su coloro che abitavano in terra tenebrosa<br>una luce rifulse.<br>Hai moltiplicato la gioia,<br>hai aumentato la letizia.<br>Gioiscono davanti a te<br>come si gioisce quando si miete<br>e come si esulta quando si divide la preda.<br>Perché tu hai spezzato il giogo che l’opprimeva,<br>la sbarra sulle sue spalle,<br>e il bastone del suo aguzzino,<br>come nel giorno di Màdian.<br>Perché ogni calzatura di soldato che marciava rimbombando<br>e ogni mantello intriso di sangue<br>saranno bruciati, dati in pasto al fuoco.<br>Perché un bambino è nato per noi,<br>ci è stato dato un figlio.<br>Sulle sue spalle è il potere<br>e il suo nome sarà:<br>Consigliere mirabile, Dio potente,<br>Padre per sempre, Principe della pace.<br>Grande sarà il suo potere<br>e la pace non avrà fine<br>sul trono di Davide e sul suo regno,<br>che egli viene a consolidare e rafforzare<br>con il diritto e la giustizia, ora e per sempre.<br>Questo farà lo zelo del Signore degli eserciti.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 95 (96)",
+       "html": "<p><strong><span class=\"rosso\">R. </span>Oggi è nato per noi il Salvatore.</strong><br>Cantate al Signore un canto nuovo,<br>cantate al Signore, uomini di tutta la terra.<br>Cantate al Signore, benedite il suo nome. <span class=\"rosso\">R.</span><br><br>Annunciate di giorno in giorno la sua salvezza.<br>In mezzo alle genti narrate la sua gloria,<br>a tutti i popoli dite le sue meraviglie. <span class=\"rosso\">R.</span><br><br>Gioiscano i cieli, esulti la terra,<br>risuoni il mare e quanto racchiude;<br>sia in festa la campagna e quanto contiene,<br>acclamino tutti gli alberi della foresta. <span class=\"rosso\">R.</span><br><br>Davanti al Signore che viene:<br>sì, egli viene a giudicare la terra;<br>giudicherà il mondo con giustizia<br>e nella sua fedeltà i popoli. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Seconda Lettura",
+       "sottotitolo": "È apparsa la grazia di Dio per tutti gli uomini.",
+       "versetto": "",
+       "html": "<p>Dalla lettera di san Paolo apostolo a Tito<br>Tt 2,11-14<br><br>Figlio mio, è apparsa la grazia di Dio, che porta salvezza a tutti gli uomini e ci insegna a rinnegare l’empietà e i desideri mondani e a vivere in questo mondo con sobrietà, con giustizia e con pietà, nell’attesa della beata speranza e della manifestazione della gloria del nostro grande Dio e salvatore Gesù Cristo.<br>Egli ha dato se stesso per noi, per riscattarci da ogni iniquità e formare per sé un popolo puro che gli appartenga, pieno di zelo per le opere buone.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Vi annuncio una grande gioia:<br>oggi è nato per voi un Salvatore, Cristo Signore. (Lc 2,10-11)<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Oggi è nato per voi il Salvatore.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Luca<br>Lc 2,1-14<br><br>In quei giorni un decreto di Cesare Augusto ordinò che si facesse il censimento di tutta la terra. Questo primo censimento fu fatto quando Quirinio era governatore della Siria. Tutti andavano a farsi censire, ciascuno nella propria città.<br>Anche Giuseppe, dalla Galilea, dalla città di Nàzaret, salì in Giudea alla città di Davide chiamata Betlemme: egli apparteneva infatti alla casa e alla famiglia di Davide. Doveva farsi censire insieme a Maria, sua sposa, che era incinta.<br>Mentre si trovavano in quel luogo, si compirono per lei i giorni del parto. Diede alla luce il suo figlio primogenito, lo avvolse in fasce e lo pose in una mangiatoia, perché per loro non c’era posto nell’alloggio.<br>C’erano in quella regione alcuni pastori che, pernottando all’aperto, vegliavano tutta la notte facendo la guardia al loro gregge. Un angelo del Signore si presentò a loro e la gloria del Signore li avvolse di luce. Essi furono presi da grande timore, ma l’angelo disse loro: «Non temete: ecco, vi annuncio una grande gioia, che sarà di tutto il popolo: oggi, nella città di Davide, è nato per voi un Salvatore, che è Cristo Signore. Questo per voi il segno: troverete un bambino avvolto in fasce, adagiato in una mangiatoia».<br>E subito apparve con l’angelo una moltitudine dell’esercito celeste, che lodava Dio e diceva:<br>«Gloria a Dio nel più alto dei cieli<br>e sulla terra pace agli uomini, che egli ama».<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p><span class=\"rosso\">Si dice il </span>Credo. <span class=\"rosso\">Alle parole:</span> e per opera dello Spirito Santo... e si è fatto uomo <span class=\"rosso\">si genuflette.</span></p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Ti sia gradita, o Padre, la nostra offerta<br>in questa notte di luce,<br>e per questo santo scambio di doni<br>trasformaci in Cristo tuo Figlio,<br>che ha innalzato l’uomo accanto a te nella gloria.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Il Verbo si fece carne<br>e noi abbiamo contemplato la sua gloria. (Gv 1,14)<br><br><span class=\"rosso\">Oppure:</span><br><br>Oggi, nella città di Davide,<br>è nato un Salvatore, che è Cristo Signore. (Lc 2,11)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Signore Dio nostro,<br>che ci doni la grazia di celebrare nella gioia<br>la nascita del redentore,<br>fa’ che giungiamo con la santità della vita<br>a condividere la sua gloria.<br>Egli vive e regna nei secoli dei secoli.</p>"
+      }
+     ]
+    },
+    {
+     "titolo": "NATALE DEL SIGNORE (MESSA DELL'AURORA) – SOLENNITÀ",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Oggi la luce splenderà su di noi:<br>è nato per noi il Signore.<br>Il suo nome sarà: Consigliere mirabile, Dio potente,<br>Padre per sempre, Principe della pace.<br>Il suo regno non avrà fine. (Cf. Is 9,1.5; Lc 1,33)<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Signore, Dio onnipotente,<br>che ci avvolgi della nuova luce del tuo Verbo fatto uomo,<br>fa’ che risplenda nelle nostre opere<br>il mistero della fede che rifulge nel nostro spirito.<br>Per il nostro Signore Gesù Cristo.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Ecco, arriva il tuo Salvatore.",
+       "versetto": "",
+       "html": "<p>Dal libro del profeta Isaìa<br>Is 62,11-12<br><br>Ecco ciò che il Signore fa sentire<br>all’estremità della terra:<br>«Dite alla figlia di Sion:<br>Ecco, arriva il tuo salvatore;<br>ecco, egli ha con sé il premio<br>e la sua ricompensa lo precede.<br>Li chiameranno Popolo santo,<br>Redenti del Signore.<br>E tu sarai chiamata Ricercata,<br>Città non abbandonata».<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 96 (97)",
+       "html": "<p><strong><span class=\"rosso\">R.</span> Oggi la luce risplende su di noi.</strong><br>Il Signore regna: esulti la terra,<br>gioiscano le isole tutte.<br>Annunciano i cieli la sua giustizia<br>e tutti i popoli vedono la sua gloria. <span class=\"rosso\">R.</span><br><br>Una luce è spuntata per il giusto,<br>una gioia per i retti di cuore.<br>Gioite, giusti, nel Signore,<br>della sua santità celebrate il ricordo. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Seconda Lettura",
+       "sottotitolo": "Ci ha salvati per la sua misericordia.",
+       "versetto": "",
+       "html": "<p>Dalla lettera di san Paolo apostolo a Tito<br>Tt 3,4-7<br><br>Figlio mio,<br>quando apparvero la bontà di Dio, salvatore nostro,<br>e il suo amore per gli uomini,<br>egli ci ha salvati,<br>non per opere giuste da noi compiute,<br>ma per la sua misericordia,<br>con un’acqua che rigenera e rinnova nello Spirito Santo,<br>che Dio ha effuso su di noi in abbondanza<br>per mezzo di Gesù Cristo, salvatore nostro,<br>affinché, giustificati per la sua grazia,<br>diventassimo, nella speranza, eredi della vita eterna.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Gloria a Dio nel più alto dei cieli<br>e sulla terra pace agli uomini, che egli ama. (Lc 2,14)<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "I pastori trovarono Maria e Giuseppe e il bambino.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Luca<br>Lc 2,15-20<br><br>Appena gli angeli si furono allontanati da loro, verso il cielo, i pastori dicevano l’un l’altro: «Andiamo dunque fino a Betlemme, vediamo questo avvenimento che il Signore ci ha fatto conoscere».<br>Andarono, senza indugio, e trovarono Maria e Giuseppe e il bambino, adagiato nella mangiatoia. E dopo averlo visto, riferirono ciò che del bambino era stato detto loro.<br>Tutti quelli che udivano si stupirono delle cose dette loro dai pastori. Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.<br>I pastori se ne tornarono, glorificando e lodando Dio per tutto quello che avevano udito e visto, com’era stato detto loro.<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p><span class=\"rosso\">Si dice il </span>Credo. <span class=\"rosso\">Alle parole:</span> e per opera dello Spirito Santo... e si è fatto uomo <span class=\"rosso\">si genuflette.</span></p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Le nostre offerte, o Padre,<br>siano degne dei misteri che oggi celebriamo:<br>come il tuo Figlio, generato nella carne,<br>si manifestò Dio e uomo,<br>così questi frutti della terra ci comunichino la vita divina.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Esulta grandemente, figlia di Sion,<br>giubila, figlia di Gerusalemme!<br>Ecco, viene il tuo Re, il Santo e Salvatore del mondo. (Cf. Zc 9,9)<br><br><span class=\"rosso\">Oppure:</span><br><br>I pastori se ne tornarono, glorificando e lodando Dio<br>per tutto quello che avevano udito e visto. (Lc 2,20)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Dio, che ci hai radunato a celebrare in devota letizia<br>la nascita del tuo Figlio,<br>concedi alla tua Chiesa<br>di conoscere con la fede le profondità del tuo mistero,<br>e di viverlo con amore intenso e generoso.<br>Per Cristo nostro Signore.</p>"
+      }
+     ]
+    },
+    {
+     "titolo": "NATALE DEL SIGNORE (MESSA DEL GIORNO) - SOLENNITÀ",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Un bambino è nato per noi,<br>ci è stato dato un figlio.<br>Sulle sue spalle è il potere<br>e il suo nome sarà:<br>Consigliere mirabile. (Is 9,5)<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Dio, che in modo mirabile<br>ci hai creati a tua immagine,<br>e in modo più mirabile<br>ci hai rinnovati e redenti,<br>fa' che possiamo condividere la vita divina del tuo Figlio,<br>che oggi ha voluto assumere la nostra natura umana.<br>Egli è Dio, e vive e regna con te.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Tutti i confini della terra vedranno la salvezza del nostro Dio.",
+       "versetto": "",
+       "html": "<p>Dal libro del profeta Isaìa<br>Is 52,7-10<br><br>Come sono belli sui monti<br>i piedi del messaggero che annuncia la pace,<br>del messaggero di buone notizie che annuncia la salvezza,<br>che dice a Sion: «Regna il tuo Dio».<br>Una voce! Le tue sentinelle alzano la voce,<br>insieme esultano,<br>poiché vedono con gli occhi<br>il ritorno del Signore a Sion.<br>Prorompete insieme in canti di gioia,<br>rovine di Gerusalemme,<br>perché il Signore ha consolato il suo popolo,<br>ha riscattato Gerusalemme.<br>Il Signore ha snudato il suo santo braccio<br>davanti a tutte le nazioni;<br>tutti i confini della terra vedranno<br>la salvezza del nostro Dio.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 97 (98)",
+       "html": "<p><strong><span class=\"rosso\">R.</span> Tutta la terra ha veduto la salvezza del nostro Dio.</strong><br>Cantate al Signore un canto nuovo,<br>perché ha compiuto meraviglie.<br>Gli ha dato vittoria la sua destra<br>e il suo braccio santo. <span class=\"rosso\">R.</span><br><br>Il Signore ha fatto conoscere la sua salvezza,<br>agli occhi delle genti ha rivelato la sua giustizia.<br>Egli si è ricordato del suo amore,<br>della sua fedeltà alla casa d'Israele. <span class=\"rosso\">R.</span><br><br>Tutti i confini della terra hanno veduto<br>la vittoria del nostro Dio.<br>Acclami il Signore tutta la terra,<br>gridate, esultate, cantate inni! <span class=\"rosso\">R.</span><br><br>Cantate inni al Signore con la cetra,<br>con la cetra e al suono di strumenti a corde;<br>con le trombe e al suono del corno<br>acclamate davanti al re, il Signore. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Seconda Lettura",
+       "sottotitolo": "Dio ha parlato a noi per mezzo del Figlio.",
+       "versetto": "",
+       "html": "<p>Dalla lettera agli Ebrei<br>Eb 1,1-6<br><br>Dio, che molte volte e in diversi modi nei tempi antichi aveva parlato ai padri per mezzo dei profeti, ultimamente, in questi giorni, ha parlato a noi per mezzo del Figlio, che ha stabilito erede di tutte le cose e mediante il quale ha fatto anche il mondo.<br>Egli è irradiazione della sua gloria e impronta della sua sostanza, e tutto sostiene con la sua parola potente. Dopo aver compiuto la purificazione dei peccati, sedette alla destra della maestà nell'alto dei cieli, divenuto tanto superiore agli angeli quanto più eccellente del loro è il nome che ha ereditato.<br>Infatti, a quale degli angeli Dio ha mai detto: «Tu sei mio figlio, oggi ti ho generato»? E ancora: «Io sarò per lui padre ed egli sarà per me figlio»? Quando invece introduce il primogenito nel mondo, dice: «Lo adorino tutti gli angeli di Dio».<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Un giorno santo è spuntato per noi:<br>venite tutti ad adorare il Signore;<br>oggi una splendida luce è discesa sulla terra.<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Il Verbo si fece carne e venne ad abitare in mezzo a noi.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Giovanni<br>Gv 1,1-18<br><br>In principio era il Verbo,<br>e il Verbo era presso Dio<br>e il Verbo era Dio.<br>Egli era, in principio, presso Dio:<br>tutto è stato fatto per mezzo di lui<br>e senza di lui nulla è stato fatto di ciò che esiste.<br>In lui era la vita<br>e la vita era la luce degli uomini;<br>la luce splende nelle tenebre<br>e le tenebre non l'hanno vinta.<br>Venne un uomo mandato da Dio:<br>il suo nome era Giovanni.<br>Egli venne come testimone<br>per dare testimonianza alla luce,<br>perché tutti credessero per mezzo di lui.<br>Non era lui la luce,<br>ma doveva dare testimonianza alla luce.<br>Veniva nel mondo la luce vera,<br>quella che illumina ogni uomo.<br>Era nel mondo<br>e il mondo è stato fatto per mezzo di lui;<br>eppure il mondo non lo ha riconosciuto.<br>Venne fra i suoi,<br>e i suoi non lo hanno accolto.<br>A quanti però lo hanno accolto<br>ha dato potere di diventare figli di Dio:<br>a quelli che credono nel suo nome,<br>i quali, non da sangue<br>né da volere di carne<br>né da volere di uomo,<br>ma da Dio sono stati generati.<br>E il Verbo si fece carne<br>e venne ad abitare in mezzo a noi;<br>e noi abbiamo contemplato la sua gloria,<br>gloria come del Figlio unigenito<br>che viene dal Padre,<br>pieno di grazia e di verità.<br>Giovanni gli dà testimonianza e proclama:<br>«Era di lui che io dissi:<br>Colui che viene dopo di me<br>è avanti a me,<br>perché era prima di me».<br>Dalla sua pienezza<br>noi tutti abbiamo ricevuto:<br>grazia su grazia.<br>Perché la Legge fu data per mezzo di Mosè,<br>la grazia e la verità vennero per mezzo di Gesù Cristo.<br>Dio, nessuno lo ha mai visto:<br>il Figlio unigenito, che è Dio<br>ed è nel seno del Padre,<br>è lui che lo ha rivelato.<br><br>Parola del Signore.<br><br><strong><span class=\"rosso\">Forma breve:</span></strong><br><br><em>Il Verbo si fece carne e venne ad abitare in mezzo a noi.</em><br><br>Dal Vangelo secondo Giovanni<br>Gv 1,1-5.9-14<br><br>In principio era il Verbo,<br>e il Verbo era presso Dio<br>e il Verbo era Dio.<br>Egli era, in principio, presso Dio:<br>tutto è stato fatto per mezzo di lui<br>e senza di lui nulla è stato fatto di ciò che esiste.<br>In lui era la vita<br>e la vita era la luce degli uomini;<br>la luce splende nelle tenebre<br>e le tenebre non l'hanno vinta.<br>Veniva nel mondo la luce vera,<br>quella che illumina ogni uomo.<br>Era nel mondo<br>e il mondo è stato fatto per mezzo di lui;<br>eppure il mondo non lo ha riconosciuto.<br>Venne fra i suoi,<br>e i suoi non lo hanno accolto.<br>A quanti però lo hanno accolto<br>ha dato potere di diventare figli di Dio:<br>a quelli che credono nel suo nome,<br>i quali, non da sangue<br>né da volere di carne<br>né da volere di uomo,<br>ma da Dio sono stati generati.<br>E il Verbo si fece carne<br>e venne ad abitare in mezzo a noi;<br>e noi abbiamo contemplato la sua gloria,<br>gloria come del Figlio unigenito<br>che viene dal Padre,<br>pieno di grazia e di verità.<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p><span class=\"rosso\">Si dice il </span>Credo. <span class=\"rosso\">Alle parole:</span> e per opera dello Spirito Santo... e si è fatto uomo <span class=\"rosso\">si genuflette.</span></p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Nel Natale del tuo Figlio ti sia gradito,<br>o Padre, questo sacrificio,<br>dal quale venne il perfetto compimento<br>della nostra riconciliazione<br>e prese origine la pienezza del culto divino.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Tutti i confini della terra hanno veduto<br>la salvezza del nostro Dio. (Cf. Sal 97,3)<br><br><span class=\"rosso\">Oppure:</span><br><br>Il Verbo si fece carne<br>e noi abbiamo contemplato la sua gloria. (Gv 1,14)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Dio misericordioso, il Salvatore del mondo, che oggi è nato<br>e nel quale siamo stati generati come tuoi figli,<br>ci comunichi il dono della vita immortale.<br>Per Cristo nostro Signore.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261226": {
+   "data": "2026-12-26",
+   "dataLabel": "26 Dicembre 2026",
+   "giorno": "SANTO STEFANO, PRIMO MARTIRE – FESTA",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261226",
+   "messe": [
+    {
+     "titolo": "",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Si aprirono le porte del cielo per santo Stefano;<br>egli è il primo della schiera dei martiri:<br>ha ricevuto in cielo la corona di gloria.<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Donaci, o Padre, di esprimere con la vita<br>il mistero che celebriamo<br>nel giorno natalizio di santo Stefano primo martire<br>e insegnaci ad amare anche i nostri nemici<br>sull'esempio di lui,<br>che morendo pregò per i suoi persecutori.<br>Per il nostro Signore Gesù Cristo.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Ecco, contemplo i cieli aperti.",
+       "versetto": "",
+       "html": "<p>Dagli Atti degli Apostoli<br>At 6,8-10.12; 7,54-60<br><br>In quei giorni, Stefano, pieno di grazia e di potenza, faceva grandi prodigi e segni tra il popolo. Allora alcuni della sinagoga detta dei Liberti, dei Cirenei, degli Alessandrini e di quelli della Cilìcia e dell'Asia, si alzarono a discutere con Stefano, ma non riuscivano a resistere alla sapienza e allo Spirito con cui egli parlava. E così sollevarono il popolo, gli anziani e gli scribi, gli piombarono addosso, lo catturarono e lo condussero davanti al Sinedrio.<br>Tutti quelli che sedevano nel Sinedrio, [udendo le sue parole,] erano furibondi in cuor loro e digrignavano i denti contro Stefano. Ma egli, pieno di Spirito Santo, fissando il cielo, vide la gloria di Dio e Gesù che stava alla destra di Dio e disse: «Ecco, contemplo i cieli aperti e il Figlio dell'uomo che sta alla destra di Dio».<br>Allora, gridando a gran voce, si turarono gli orecchi e si scagliarono tutti insieme contro di lui, lo trascinarono fuori della città e si misero a lapidarlo. E i testimoni deposero i loro mantelli ai piedi di un giovane, chiamato Saulo. E lapidavano Stefano, che pregava e diceva: «Signore Gesù, accogli il mio spirito». Poi piegò le ginocchia e gridò a gran voce: «Signore, non imputare loro questo peccato». Detto questo, morì.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 30 (31)",
+       "html": "<p><strong><span class=\"rosso\">R.</span> Alle tue mani, Signore, affido il mio spirito.</strong><br>Sii per me una roccia di rifugio,<br>un luogo fortificato che mi salva.<br>Perché mia rupe e mia fortezza tu sei,<br>per il tuo nome guidami e conducimi. <span class=\"rosso\">R</span><strong>.</strong><br><br>Alle tue mani affido il mio spirito;<br>tu mi hai riscattato, Signore, Dio fedele.<br>Esulterò e gioirò per la tua grazia,<br>perché hai guardato alla mia miseria. <span class=\"rosso\">R.</span><br><br>Liberami dalla mano dei miei nemici<br>e dai miei persecutori:<br>sul tuo servo fa' splendere il tuo volto,<br>salvami per la tua misericordia. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Benedetto colui che viene nel nome del Signore;<br>il Signore è Dio, egli ci illumina. (Sal 117 (118),26a.27a)<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Non siete voi a parlare, ma è lo Spirito del Padre vostro.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 10,17-22<br><br>In quel tempo, Gesù disse ai suoi apostoli: «Guardatevi dagli uomini, perché vi consegneranno ai tribunali e vi flagelleranno nelle loro sinagoghe; e sarete condotti davanti a governatori e re per causa mia, per dare testimonianza a loro e ai pagani. Ma, quando vi consegneranno, non preoccupatevi di come o di che cosa direte, perché vi sarà dato in quell'ora ciò che dovrete dire: infatti non siete voi a parlare, ma è lo Spirito del Padre vostro che parla in voi. Il fratello farà morire il fratello e il padre il figlio, e i figli si alzeranno ad accusare i genitori e li uccideranno. Sarete odiati da tutti a causa del mio nome. Ma chi avrà perseverato fino alla fine sarà salvato».<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Ti siano graditi, o Signore,<br>i doni del servizio sacerdotale<br>che oggi ti presentiamo nella gloriosa memoria<br>del santo martire Stefano.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Lapidavano Stefano, che pregava e diceva:<br>«Signore Gesù, accogli il mio spirito». (At 7,59)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Ti rendiamo grazie<br>per i molteplici doni della tua misericordia, o Padre,<br>che ci salvi con la nascita del tuo Figlio<br>e ci allieti con la celebrazione del santo martire Stefano.<br>Per Cristo nostro Signore.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261227": {
+   "data": "2026-12-27",
+   "dataLabel": "27 Dicembre 2026",
+   "giorno": "DOMENICA FRA L'OTTAVA DI NATALE – SANTA FAMIGLIA DI GESU', MARIA E GIUSEPPE, FESTA – ANNO B",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261227",
+   "messe": [
+    {
+     "titolo": "",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>I pastori andarono, senza indugio, e trovarono Maria e Giuseppe<br>e il bambino adagiato nella mangiatoia. (Lc 2,16)<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Dio, che nella santa Famiglia<br>ci hai dato un vero modello di vita,<br>fa’ che nelle nostre famiglie fioriscano le stesse virtù e lo stesso amore,<br>perché, riuniti insieme nella tua casa,<br>possiamo godere la gioia senza fine.<br>Per il nostro Signore Gesù Cristo.<br><br><span class=\"rosso\">Oppure:</span><br><br>O Dio, nostro creatore e Padre,<br>tu hai voluto che il tuo Figlio<br>crescesse in sapienza, età e grazia<br>nella famiglia di Nazaret;<br>ravviva in noi la venerazione<br>per il dono e il mistero della vita,<br>perché diventiamo partecipi della fecondità del tuo amore.<br>Per il nostro Signore Gesù Cristo.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Uno nato da te sarà tuo erede.",
+       "versetto": "",
+       "html": "<p>Dal libro della Gènesi<br>Gen 15,1-6; 21,1-3<br><br>In quei giorni, fu rivolta ad Abram, in visione, questa parola del Signore: «Non temere, Abram. Io sono il tuo scudo; la tua ricompensa sarà molto grande».<br>Rispose Abram: «Signore Dio, che cosa mi darai? Io me ne vado senza figli e l'erede della mia casa è Elièzer di Damasco». Soggiunse Abram: «Ecco, a me non hai dato discendenza e un mio domestico sarà mio erede». Ed ecco, gli fu rivolta questa parola dal Signore: «Non sarà costui il tuo erede, ma uno nato da te sarà il tuo erede». Poi lo condusse fuori e gli disse: «Guarda in cielo e conta le stelle, se riesci a contarle» e soggiunse: «Tale sarà la tua discendenza».<br>Egli credette al Signore, che glielo accreditò come giustizia.<br>Il Signore visitò Sara, come aveva detto, e fece a Sara come aveva promesso. Sara concepì e partorì ad Abramo un figlio nella vecchiaia, nel tempo che Dio aveva fissato. Abramo chiamò Isacco il figlio che gli era nato, che Sara gli aveva partorito.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 104 (105)",
+       "html": "<p><strong><span class=\"rosso\">R.</span> Il Signore è fedele al suo patto.</strong><br>Rendete grazie al Signore e invocate il suo nome,<br>proclamate fra i popoli le sue opere.<br>A lui cantate, a lui inneggiate,<br>meditate tutte le sue meraviglie. <span class=\"rosso\">R.</span><br><br>Gloriatevi del suo santo nome:<br>gioisca il cuore di chi cerca il Signore.<br>Cercate il Signore e la sua potenza,<br>ricercate sempre il suo volto. <span class=\"rosso\">R.</span><br><br>Ricordate le meraviglie che ha compiuto,<br>i suoi prodigi e i giudizi della sua bocca,<br>voi, stirpe di Abramo, suo servo,<br>figli di Giacobbe, suo eletto. <span class=\"rosso\">R.</span><br><br>Si è sempre ricordato della sua alleanza,<br>parola data per mille generazioni,<br>dell'alleanza stabilita con Abramo<br>e del suo giuramento a Isacco. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Seconda Lettura",
+       "sottotitolo": "La fede di Abramo, di Sara e di Isacco.",
+       "versetto": "",
+       "html": "<p>Dalla lettera agli Ebrei<br>Eb 11,8.11-12.17-19<br><br>Fratelli, per fede, Abramo, chiamato da Dio, obbedì partendo per un luogo che doveva ricevere in eredità, e partì senza sapere dove andava.<br>Per fede, anche Sara, sebbene fuori dell'età, ricevette la possibilità di diventare madre, perché ritenne degno di fede colui che glielo aveva promesso. Per questo da un uomo solo, e inoltre già segnato dalla morte, nacque una discendenza numerosa come le stelle del cielo e come la sabbia che si trova lungo la spiaggia del mare e non si può contare.<br>Per fede, Abramo, messo alla prova, offrì Isacco, e proprio lui, che aveva ricevuto le promesse, offrì il suo unigenito figlio, del quale era stato detto: «Mediante Isacco avrai una tua discendenza». Egli pensava infatti che Dio è capace di far risorgere anche dai morti: per questo lo riebbe anche come simbolo.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Molte volte e in diversi modi nei tempi antichi<br>Dio ha parlato ai padri per mezzo dei profeti,<br>ultimamente, in questi giorni,<br>ha parlato a noi per mezzo del Figlio. (Eb 1,1-2)<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Il bambino cresceva pieno di sapienza.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Luca<br>Lc 2,22-40<br><br>Quando furono compiuti i giorni della loro purificazione rituale, secondo la legge di Mosè, [Maria e Giuseppe] portarono il bambino [Gesù] a Gerusalemme per presentarlo al Signore - come è scritto nella legge del Signore: «Ogni maschio primogenito sarà sacro al Signore» - e per offrire in sacrificio una coppia di tortore o due giovani colombi, come prescrive la legge del Signore.<br>Ora a Gerusalemme c'era un uomo di nome Simeone, uomo giusto e pio, che aspettava la consolazione d'Israele, e lo Spirito Santo era su di lui. Lo Spirito Santo gli aveva preannunciato che non avrebbe visto la morte senza prima aver veduto il Cristo del Signore. Mosso dallo Spirito, si recò al tempio e, mentre i genitori vi portavano il bambino Gesù per fare ciò che la Legge prescriveva a suo riguardo, anch'egli lo accolse tra le braccia e benedisse Dio, dicendo:<br>«Ora puoi lasciare, o Signore, che il tuo servo<br>vada in pace, secondo la tua parola,<br>perché i miei occhi hanno visto la tua salvezza,<br>preparata da te davanti a tutti i popoli:<br>luce per rivelarti alle genti<br>e gloria del tuo popolo, Israele».<br>Il padre e la madre di Gesù si stupivano delle cose che si dicevano di lui. Simeone li benedisse e a Maria, sua madre, disse: «Ecco, egli è qui per la caduta e la risurrezione di molti in Israele e come segno di contraddizione - e anche a te una spada trafiggerà l'anima -, affinché siano svelati i pensieri di molti cuori».<br>C'era anche una profetessa, Anna, figlia di Fanuèle, della tribù di Aser. Era molto avanzata in età, aveva vissuto con il marito sette anni dopo il suo matrimonio, era poi rimasta vedova e ora aveva ottantaquattro anni. Non si allontanava mai dal tempio, servendo Dio notte e giorno con digiuni e preghiere. Sopraggiunta in quel momento, si mise anche lei a lodare Dio e parlava del bambino a quanti aspettavano la redenzione di Gerusalemme.<br>Quando ebbero adempiuto ogni cosa secondo la legge del Signore, fecero ritorno in Galilea, alla loro città di Nàzaret.<br>Il bambino cresceva e si fortificava, pieno di sapienza, e la grazia di Dio era su di lui.<br><br>Parola del Signore.<br><br><strong><span class=\"rosso\">Forma breve</span></strong><br><em>Il bambino cresceva pieno di sapienza.</em><br><br>Dal Vangelo secondo Luca<br>Lc 2,22.39-40<br><br>Quando furono compiuti i giorni della loro purificazione rituale, secondo la legge di Mosè, [Maria e Giuseppe] portarono il bambino [Gesù] a Gerusalemme per presentarlo al Signore.<br>Quando ebbero adempiuto ogni cosa secondo la legge del Signore, fecero ritorno in Galilea, alla loro città di Nàzaret. Il bambino cresceva e si fortificava, pieno di sapienza, e la grazia di Dio era su di lui.<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Ti offriamo, o Signore, il sacrificio di riconciliazione<br>e, per intercessione della Vergine Madre e di san Giuseppe,<br>ti preghiamo di rendere salde le nostre famiglie<br>nella tua grazia e nella tua pace.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Il nostro Dio è apparso sulla terra,<br>e ha vissuto fra gli uomini. (Cf. Bar 3,38)<br><br><span class=\"rosso\">Oppure:</span><br><br>Il padre e la madre di Gesù si stupivano delle cose dette di lui.<br>Simeone li benedisse e parlò a Maria, sua Madre. (Cf. Lc 2,33-34)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Padre clementissimo, che ci nutri con questi sacramenti,<br>concedi a noi di seguire con fedeltà gli esempi della santa Famiglia,<br>perché, dopo le prove della vita,<br>siamo associati alla sua gloria in cielo.<br>Per Cristo nostro Signore.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261228": {
+   "data": "2026-12-28",
+   "dataLabel": "28 Dicembre 2026",
+   "giorno": "SANTI INNOCENTI, MARTIRI – FESTA",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261228",
+   "messe": [
+    {
+     "titolo": "",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>I santi Innocenti furono uccisi per Cristo, Agnello senza macchia,<br>e in cielo lo seguono cantando sempre: Gloria a te, o Signore.<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Dio, che oggi nei santi Innocenti<br>sei stato glorificato non a parole ma con il martirio,<br>concedi anche a noi di esprimere nella vita<br>la fede che professiamo con le labbra.<br>Per il nostro Signore Gesù Cristo.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Il sangue di Gesù ci purifica da ogni peccato.",
+       "versetto": "",
+       "html": "<p>Dalla prima lettera di san Giovanni apostolo<br>1Gv 1,5-2,2<br><br>Figlioli miei, questo è il messaggio che abbiamo udito da lui e che noi vi annunciamo: Dio è luce e in lui non c'è tenebra alcuna. Se diciamo di essere in comunione con lui e camminiamo nelle tenebre, siamo bugiardi e non mettiamo in pratica la verità. Ma se camminiamo nella luce, come egli è nella luce, siamo in comunione gli uni con gli altri, e il sangue di Gesù, il Figlio suo, ci purifica da ogni peccato.<br>Se diciamo di essere senza peccato, inganniamo noi stessi e la verità non è in noi. Se confessiamo i nostri peccati, egli è fedele e giusto tanto da perdonarci i peccati e purificarci da ogni iniquità. Se diciamo di non avere peccato, facciamo di lui un bugiardo e la sua parola non è in noi.<br>Figlioli miei, vi scrivo queste cose perché non pecchiate; ma se qualcuno ha peccato, abbiamo un Paràclito presso il Padre: Gesù Cristo, il giusto. È lui la vittima di espiazione per i nostri peccati; non soltanto per i nostri, ma anche per quelli di tutto il mondo.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 123 (124)",
+       "html": "<p><strong><span class=\"rosso\">R. </span>Chi dona la sua vita risorge nel Signore. </strong><br><span class=\"rosso\">Oppure: </span><br><strong><span class=\"rosso\">R. </span>A te grida, Signore, il dolore innocente.</strong><br><br>Se il Signore non fosse stato per noi,<br>quando eravamo assaliti,<br>allora ci avrebbero inghiottiti vivi,<br>quando divampò contro di noi la loro collera. <span class=\"rosso\">R.</span><br><br>Allora le acque ci avrebbero travolti,<br>un torrente ci avrebbe sommersi;<br>allora ci avrebbero sommersi<br>acque impetuose. <span class=\"rosso\">R.</span><br><br>Siamo stati liberati come un passero<br>dal laccio dei cacciatori.<br>Il nostro aiuto è nel nome del Signore:<br>egli ha fatto cielo e terra.<span class=\"rosso\"> R.</span></p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Noi ti lodiamo, Dio, ti proclamiamo Signore;<br>ti acclama la candida schiera dei martiri.<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Erode mandò a uccidere tutti i bambini che stavano a Betlemme.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Matteo<br>Mt 2,13-18<br><br>I Magi erano appena partiti, quando un angelo del Signore apparve in sogno a Giuseppe e gli disse: «Àlzati, prendi con te il bambino e sua madre, fuggi in Egitto e resta là finché non ti avvertirò: Erode infatti vuole cercare il bambino per ucciderlo».<br>Egli si alzò, nella notte, prese il bambino e sua madre e si rifugiò in Egitto, dove rimase fino alla morte di Erode, perché si compisse ciò che era stato detto dal Signore per mezzo del profeta:<br>«Dall'Egitto ho chiamato mio figlio».<br>Quando Erode si accorse che i Magi si erano presi gioco di lui, si infuriò e mandò a uccidere tutti i bambini che stavano a Betlemme e in tutto il suo territorio e che avevano da due anni in giù, secondo il tempo che aveva appreso con esattezza dai Magi.<br>Allora si compì ciò che era stato detto per mezzo del profeta Geremìa:<br>«Un grido è stato udito in Rama,<br>un pianto e un lamento grande:<br>Rachele piange i suoi figli<br>e non vuole essere consolata,<br>perché non sono più».<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Accogli, o Signore, i doni dei tuoi servi fedeli<br>e purifica coloro che celebrano con devozione i tuoi misteri,<br>fonte di salvezza anche per quelli che ancora non ti conoscono.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Sono stati redenti tra gli uomini<br>come primizie per Dio e per l'Agnello<br>e lo seguono ovunque vada. (Cf. Ap 14,4)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>O Padre, concedi con abbondanza la tua salvezza<br>ai fedeli nutriti dei tuoi santi misteri<br>nella festa dei martiri Innocenti che,<br>ancora incapaci di confessare il nome del tuo Figlio,<br>per la sua nascita furono coronati di grazia celeste.<br>Per Cristo nostro Signore.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "20261229": {
+   "data": "2026-12-29",
+   "dataLabel": "29 Dicembre 2026",
+   "giorno": "29 DICEMBRE – QUINTO GIORNO FRA L'OTTAVA DI NATALE",
+   "url": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261229",
+   "messe": [
+    {
+     "titolo": "",
+     "sezioni": [
+      {
+       "titolo": "Antifona",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Dio ha tanto amato il mondo da dare il Figlio unigenito,<br>perché chiunque crede in lui non vada perduto,<br>ma abbia la vita eterna. (Gv 3,16)<br><br><span class=\"rosso\">Si dice il Gloria.</span></p>"
+      },
+      {
+       "titolo": "Colletta",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Onnipotente e invisibile Dio,<br>che nella venuta del Cristo, vera luce,<br>hai vinto le tenebre del mondo,<br>volgiti a noi con sguardo sereno,<br>perché possiamo celebrare con lode unanime<br>la nascita gloriosa del tuo unico Figlio.<br>Egli è Dio, e vive e regna con te.</p>"
+      },
+      {
+       "titolo": "Prima Lettura",
+       "sottotitolo": "Chi ama suo fratello, rimane nella luce.",
+       "versetto": "",
+       "html": "<p>Dalla prima lettera di san Giovanni apostolo<br>1Gv 2,3-11<br><br>Figlioli miei, da questo sappiamo di avere conosciuto Gesù: se osserviamo i suoi comandamenti. Chi dice: «Lo conosco», e non osserva i suoi comandamenti, è bugiardo e in lui non c'è la verità. Chi invece osserva la sua parola, in lui l'amore di Dio è veramente perfetto. Da questo conosciamo di essere in lui. Chi dice di rimanere in lui, deve anch'egli comportarsi come lui si è comportato.<br>Carissimi, non vi scrivo un nuovo comandamento, ma un comandamento antico, che avete ricevuto da principio. Il comandamento antico è la Parola che avete udito. Eppure vi scrivo un comandamento nuovo, e ciò è vero in lui e in voi, perché le tenebre stanno diradandosi e già appare la luce vera.<br>Chi dice di essere nella luce e odia suo fratello, è ancora nelle tenebre. Chi ama suo fratello, rimane nella luce e non vi è in lui occasione di inciampo. Ma chi odia suo fratello, è nelle tenebre, cammina nelle tenebre e non sa dove va, perché le tenebre hanno accecato i suoi occhi.<br><br>Parola di Dio.</p>"
+      },
+      {
+       "titolo": "Salmo Responsoriale",
+       "sottotitolo": "",
+       "versetto": "Dal Sal 95 (96)",
+       "html": "<p><strong><span class=\"rosso\">R. </span>Gloria nei cieli e gioia sulla terra.</strong><br>Cantate al Signore un canto nuovo,<br>cantate al Signore, uomini di tutta la terra.<br>Cantate al Signore, benedite il suo nome. <span class=\"rosso\">R.</span><br><br>Annunciate di giorno in giorno la sua salvezza.<br>In mezzo alle genti narrate la sua gloria,<br>a tutti i popoli dite le sue meraviglie.<span class=\"rosso\"> R.</span><br><br>Il Signore ha fatto i cieli;<br>maestà e onore sono davanti a lui,<br>forza e splendore nel suo santuario. <span class=\"rosso\">R.</span></p>"
+      },
+      {
+       "titolo": "Acclamazione al Vangelo",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Alleluia, alleluia.<br><br>Luce per rivelarti alle genti<br>e gloria del tuo popolo, Israele. (Lc 2,32)<br><br>Alleluia.</p>"
+      },
+      {
+       "titolo": "Vangelo",
+       "sottotitolo": "Luce per rivelarti alle genti.",
+       "versetto": "",
+       "html": "<p>Dal Vangelo secondo Luca<br>Lc 2,22-35<br><br>Quando furono compiuti i giorni della loro purificazione rituale, secondo la legge di Mosè, [Maria e Giuseppe] portarono il bambino [Gesù] a Gerusalemme per presentarlo al Signore - come è scritto nella legge del Signore: «Ogni maschio primogenito sarà sacro al Signore» - e per offrire in sacrificio una coppia di tortore o due giovani colombi, come prescrive la legge del Signore.<br>Ora a Gerusalemme c'era un uomo di nome Simeone, uomo giusto e pio, che aspettava la consolazione d'Israele, e lo Spirito Santo era su di lui. Lo Spirito Santo gli aveva preannunciato che non avrebbe visto la morte senza prima aver veduto il Cristo del Signore. Mosso dallo Spirito, si recò al tempio e, mentre i genitori vi portavano il bambino Gesù per fare ciò che la Legge prescriveva a suo riguardo, anch'egli lo accolse tra le braccia e benedisse Dio, dicendo:<br>«Ora puoi lasciare, o Signore, che il tuo servo<br>vada in pace, secondo la tua parola,<br>perché i miei occhi hanno visto la tua salvezza,<br>preparata da te davanti a tutti i popoli:<br>luce per rivelarti alle genti<br>e gloria del tuo popolo, Israele».<br>Il padre e la madre di Gesù si stupivano delle cose che si dicevano di lui. Simeone li benedisse e a Maria, sua madre, disse: «Ecco, egli è qui per la caduta e la risurrezione di molti in Israele e come segno di contraddizione - e anche a te una spada trafiggerà l'anima -, affinché siano svelati i pensieri di molti cuori».<br><br>Parola del Signore.</p>"
+      },
+      {
+       "titolo": "Sulle offerte",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Accogli, o Signore, i nostri doni<br>in questo misterioso incontro<br>tra la nostra povertà e la tua grandezza:<br>noi ti offriamo le cose che ci hai dato,<br>tu donaci in cambio te stesso.<br>Per Cristo nostro Signore.</p>"
+      },
+      {
+       "titolo": "Antifona alla comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Grazie alla tenerezza e misericordia del nostro Dio,<br>verrà a visitarci un sole che sorge dall’alto. (Cf. Lc 1,78)</p>"
+      },
+      {
+       "titolo": "Dopo la comunione",
+       "sottotitolo": "",
+       "versetto": "",
+       "html": "<p>Dio onnipotente,<br>fa' che la forza inesauribile di questi santi misteri<br>ci sostenga in ogni momento della nostra vita.<br>Per Cristo nostro Signore.</p>"
       }
      ]
     }
