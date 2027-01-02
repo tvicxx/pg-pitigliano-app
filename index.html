@@ -192,6 +192,12 @@
     .status-badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; }
     .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
     .badge-err { background: var(--err-bg); color: var(--err-text); }
+    /* Pulsante "Ricarica app" dentro il popup Stato del sito */
+    .reload-box { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-soft); }
+    .reload-btn { width: 100%; padding: 10px 16px; border-radius: 6px; border: 2px solid var(--accent); background: transparent; color: var(--primary); font-family: inherit; font-size: 0.95rem; font-weight: bold; cursor: pointer; }
+    .reload-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .reload-btn[data-busy] { opacity: 0.7; cursor: default; }
+    .reload-help { margin: 6px 0 0 0; font-size: 0.78rem; color: var(--text-soft); line-height: 1.4; }
 
     /* Footer / Crediti */
     footer { text-align: center; padding: 16px; background: var(--surface); font-size: 0.85rem; color: var(--text-soft); border-top: 1px solid var(--border-soft); margin-top: auto; }
@@ -327,6 +333,11 @@
         </div>
       </div>
 
+      <div class="reload-box">
+        <button type="button" id="reloadBtn" class="reload-btn" onclick="forceReload(event)">Ricarica app 🔄</button>
+        <p class="reload-help">Se qualcosa non si aggiorna, scarica di nuovo tutta l'app dal sito. Serve internet.</p>
+      </div>
+
       <button onclick="toggleModal(false)" style="margin-top: 14px; background: var(--accent); color: white; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; width: 100%; font-weight:bold;">Chiudi</button>
     </div>
   </div>
@@ -347,6 +358,45 @@
       // una scheda nascosta perde lo scorrimento: ricentra il giorno scelto
       if (tabId === 'liturgia') centerSelectedDay(false);
       if (tabId === 'ore') openOreTab();
+    }
+
+    // Ricarica l'app da zero: nella webapp aggiunta alla home non c'è il tasto "ricarica" del browser.
+    // Cancella la copia salvata sul telefono (service worker + cache) e riscarica tutti i file dal sito.
+    async function forceReload(ev) {
+      if (ev) ev.preventDefault();
+      const a = document.getElementById('reloadBtn');
+      if (!a || a.dataset.busy) return;
+      const label = a.textContent;
+      const say = t => { a.textContent = t; };
+      a.dataset.busy = '1';
+      say('Controllo la connessione…');
+      // prima si prova la rete: senza internet non si cancella niente, così l'app resta utilizzabile offline
+      try {
+        const r = await fetch('./manifest.json?ping=' + Date.now(), { cache: 'no-store' });
+        if (!r.ok) throw new Error('rete');
+      } catch (e) {
+        say('Serve internet: l\u2019app resta com\u2019è');
+        setTimeout(() => { say(label); delete a.dataset.busy; }, 3500);
+        return;
+      }
+      say('Scarico tutto di nuovo…');
+      try {
+        if ('serviceWorker' in navigator) {
+          const regs = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(regs.map(g => g.unregister()));
+        }
+        const svuota = async () => {
+          if (!window.caches) return;
+          for (const k of await caches.keys()) await caches.delete(k);
+        };
+        await svuota();
+        // "reload" = salta anche la memoria temporanea del browser e chiede i file freschi al sito
+        const files = ['./', './index.html', './canti.js', './logo.png', './logoPG_WebApp.png',
+                       './manifest.json', './messa.json', './ore.json', './sw.js'];
+        await Promise.all(files.map(f => fetch(f, { cache: 'reload' }).catch(() => {})));
+        await svuota();
+      } catch (e) { /* si ricarica comunque */ }
+      location.reload();
     }
 
     // Apre una nuova segnalazione su GitHub già compilata con sezione e dispositivo
