@@ -155,6 +155,11 @@ const canti = [
     titolo: "Servire è regnare",
     categotia: "Offertorio / Comunione",
     testo: "Guardiamo a te che sei\nMaestro e Signore:\nchinato a terra stai,\nci mostri che l'amore\nè cingersi il grembiule,\nsapersi inginocchiare,\nc'insegni che amare è servire.\n\n<b>RIT: Fa' che impariamo, Signore, da Te,\nche il più grande è chi più sa servire,\nchi s'abbassa e chi sa piegare,\nperché grande è soltanto l'amore.</b>\n\nE ti vediamo poi,\nMaestro e Signore,\nche lavi i piedi a noi\nche siamo tue creature\ne cinto del grembiule,\nche è il manto tuo regale,\nci insegni che servire è regnare. <b>RIT.</b>"
+  },
+  {
+    titolo: "Invochiamo la tua presenza",
+    categoria: "Ingresso / Finale",
+    testo: "Invochiamo la tua presenza vieni Signor\nInvochiamo la tua presenza scendi su di noi\nVieni Consolatore, dona pace e umiltà\nAcqua viva d'amore questo cuore apriamo a Te\n\n<b>RIT: Vieni Spirito, vieni Spirito, scendi su di noi!\nVieni Spirito, vieni Spirito, scendi su di noi!\nVieni su noi Maranathà, vieni su noi Spirito!\nVieni Spirito, vieni Spirito, scendi su di noi!\nVieni Spirito, vieni Spirito, scendi su di noi,\nscendi su di noi</b>\n\nInvochiamo la tua presenza vieni Signor\nInvochiamo la tua presenza scendi su di noi\nVieni luce dei cuori dona forza e fedeltà\nFuoco eterno d'amore questa vita offriamo a te <b>RIT.</b>"
   }
 ];
 
